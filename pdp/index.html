@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonderchef revamped PDP sample | Troopod</title>
+<meta name="claude:search" content="Interactive mock-up of a revamped Chef Magic product page: tap a numbered change on the phone to see what changed, the funnel number behind it and a past test.">
+<meta name="description" content="Troopod sample: the Chef Magic product page rebuilt, one change at a time, each with the number behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#F3F1EC;font-family:Inter,system-ui,sans-serif;color:#1C1A17}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 48px}
+.eb{font-size:13px;font-weight:600;letter-spacing:.12em;color:#6B665E;margin:0 0 10px}
+h1{margin:0 0 12px;font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.1}
+.lead{margin:0 0 30px;font-size:16.5px;line-height:1.55;color:#4F4B45;max-width:960px}
+.main{display:grid;grid-template-columns:414px minmax(0,1fr);gap:56px;align-items:start}
+.phone{background:#fff;border:1px solid #D9D5CD;border-radius:36px;padding:14px 12px 18px;box-shadow:0 20px 50px rgba(40,30,20,.08)}
+.scr{height:780px;overflow-y:auto;scroll-behavior:smooth;margin:0 -4px;padding:0 4px;font-family:Roboto,sans-serif}
+.sec{position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:10px;border-radius:14px;outline:3px solid transparent;outline-offset:-3px;opacity:.5;transition:opacity .25s,outline-color .25s;cursor:pointer}
+.sec.on{opacity:1;outline-color:#BE2C3F;cursor:default}
+.pin{position:absolute;right:6px;top:6px;width:34px;height:34px;border-radius:17px;border:2px solid #fff;background:#8A857D;color:#fff;font:700 14px Inter,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.22);cursor:pointer;z-index:2}
+.sec.on .pin{background:#BE2C3F}
+.side{position:sticky;top:24px;display:flex;flex-direction:column;gap:16px}
+.dots{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dots button{width:44px;height:44px;border-radius:22px;border:1px solid #D9D5CD;background:#fff;font:700 15px Inter,sans-serif;color:#1C1A17;cursor:pointer}
+.dots button.on{background:#BE2C3F;border-color:#BE2C3F;color:#fff}
+.dots span{margin-left:8px;font-size:13px;color:#6B665E}
+.card{background:#fff;border:1px solid #E2DED7;border-radius:20px;padding:28px 30px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(40,30,20,.06);animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#BE2C3F}
+.st{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #EEEAE3}
+.st b{font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(38px,5vw,52px);line-height:1;color:#BE2C3F;white-space:nowrap}
+.st span{font-size:15px;line-height:1.4;color:#4F4B45;max-width:300px}
+.card h2{margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(21px,2.4vw,26px);line-height:1.2;font-weight:600}
+.card p{margin:0;font-size:15.5px;line-height:1.55;color:#2A2723}
+.card p.n{color:#5E5A53}
+.tb{font-size:14.5px;line-height:1.5;color:#5E5A53;background:#F6F4EF;border-radius:10px;padding:12px 14px}
+.tb b{color:#2A2723}
+.nav{display:flex;gap:10px}
+.nav button{flex:1;height:48px;border-radius:12px;border:1px solid #D9D5CD;background:#fff;font:600 15px Inter,sans-serif;color:#1C1A17;cursor:pointer}
+.nav button.nx{background:#BE2C3F;border-color:#BE2C3F;color:#fff}
+@media (max-width:900px){.main{grid-template-columns:1fr;gap:22px}.phone{max-width:414px;margin:0 auto;width:100%}.scr{height:520px}.side{position:static}.wrap{padding:28px 14px 40px}.card{padding:22px 20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eb">TROOPOD × WONDERCHEF · SAMPLE PRODUCT PAGE</p>
+<h1>Revamped product page: Chef Magic Kitchen Robot</h1>
+<p class="lead">Six changes, each built on a number from Chef Magic's own funnel (GA4 and Clarity, 90 days) and a test Troopod has run before. Tap a red number on the page, or use Next, to see one change at a time. Every price, spec and promise is from Wonderchef's live page; items marked PROPOSAL need Wonderchef's sign-off.</p>
+<div class="main">
+<div class="phone"><div style="background: #BE2C3F; color: #FFFFFF; font-family: Roboto, sans-serif; font-size: 12px; font-weight: 500; text-align: center; padding: 8px 0; border-radius: 22px 22px 0 0">Pay Day Deal · 15% off above ₹7,499</div>
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 8px 2px">
+<button aria-label="Menu" style="width: 44px; height: 44px; border: none; background: none; padding: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<img src="assets/logo.png" alt="Wonderchef" style="display: block; height: 24px; width: auto">
+<button aria-label="Cart" style="width: 44px; height: 44px; border: none; background: none; padding: 0; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2L5 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button>
+</div><div class="scr" id="scr">
+<section class="sec" id="s1" data-i="0"><div style="position: relative; background: #F6F5F2; border-radius: 14px">
+<img src="assets/g1.jpg" alt="Chef Magic with its blades, basket, scrubber, spatula and measuring spoons" style="display: block; width: 100%; height: 360px; object-fit: contain; border-radius: 14px">
+<div style="position: absolute; left: 12px; top: 12px; background: rgba(34,34,34,0.82); color: #FFFFFF; font-size: 12px; font-weight: 500; padding: 6px 10px; border-radius: 14px">3D: tap the lid, watch it cook</div>
+<div style="position: absolute; right: 12px; bottom: 12px; display: flex; background: #FFFFFF; border-radius: 22px; padding: 4px; gap: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.16)">
+<button style="height: 36px; padding: 0 16px; border: none; border-radius: 18px; background: #222222; color: #FFFFFF; font: 600 13px Inter, sans-serif">3D</button>
+<button style="height: 36px; padding: 0 14px; border: none; border-radius: 18px; background: none; color: #222222; font: 500 13px Inter, sans-serif">Photos</button>
+</div>
+</div>
+<div style="font-size: 12px; color: #6B6B6B">Short clips from Wonderchef&#8217;s own recipe videos</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px"><button style="height: 44px; border: 1px solid #D9D5CD; border-radius: 10px; background: #FFFFFF; color: #222222; font: 500 12.5px Inter, sans-serif">Kneads atta</button><button style="height: 44px; border: 1px solid #D9D5CD; border-radius: 10px; background: #FFFFFF; color: #222222; font: 500 12.5px Inter, sans-serif">Bhuna, stirred</button><button style="height: 44px; border: 1px solid #D9D5CD; border-radius: 10px; background: #FFFFFF; color: #222222; font: 500 12.5px Inter, sans-serif">Steams momos</button></div><button class="pin" data-i="0" aria-label="Change 1">1</button></section>
+<section class="sec" id="s2" data-i="1"><div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: 21px; line-height: 1.25; font-weight: 700">Chef Magic Kitchen Robot</h2>
+<div style="display: flex; align-items: baseline; gap: 10px; margin-top: 2px">
+<span style="font-size: 27px; font-weight: 700">&#8377;32,999</span>
+<span style="font-size: 14px; color: #6B6B6B; text-decoration: line-through">MRP &#8377;1,00,800</span>
+<span style="font-size: 12.5px; font-weight: 700; color: #3F7300; background: #EAF4DC; padding: 3px 7px; border-radius: 6px">Save 67%</span>
+</div>
+<div style="background: #F4F8FF; border: 1px solid #DCE8FB; border-radius: 10px; padding: 10px 12px; font-size: 13px; line-height: 1.45; color: #1F3B66"><b>One machine instead of seven:</b> cooktop, mixer, chopper, stirrer, steamer, pot and kneader</div>
+<div style="font-size: 13px; color: #333333; line-height: 1.5"><b>0% EMI on UPI</b>, monthly plans shown here &#183; <b>2-year doorstep warranty</b> &#183; service in 20,000+ pin codes</div>
+</div><button class="pin" data-i="1" aria-label="Change 2">2</button></section>
+<section class="sec" id="s3" data-i="2"><div style="display: flex; flex-direction: column; gap: 8px; ">
+<div style="font-size: 15px; font-weight: 700">Cooks your food</div>
+<div style="display: flex; gap: 8px; overflow: hidden"><div style="flex: none; width: 112px; border: 1px solid #ECECEC; border-radius: 12px; padding: 10px; font-size: 12.5px; line-height: 1.35; background: #FFFBF4"><b style="display: block; font-size: 13.5px; margin-bottom: 3px">Pav bhaji</b>Guided step by step</div><div style="flex: none; width: 112px; border: 1px solid #ECECEC; border-radius: 12px; padding: 10px; font-size: 12.5px; line-height: 1.35; background: #FFFBF4"><b style="display: block; font-size: 13.5px; margin-bottom: 3px">Veg pulao</b>Guided step by step</div><div style="flex: none; width: 112px; border: 1px solid #ECECEC; border-radius: 12px; padding: 10px; font-size: 12.5px; line-height: 1.35; background: #FFFBF4"><b style="display: block; font-size: 13.5px; margin-bottom: 3px">Thakkali sadam</b>Guided step by step</div></div>
+<div style="font-size: 12.5px; color: #6B6B6B">400+ recipes by Chef Sanjeev Kapoor, one count everywhere</div>
+</div><button class="pin" data-i="2" aria-label="Change 3">3</button></section>
+<section class="sec" id="s4" data-i="3"><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<button style="height: 50px; border: 1.5px solid #BE2C3F; border-radius: 10px; background: #FFFFFF; color: #BE2C3F; font: 700 15px Roboto, sans-serif">Add to cart</button>
+<button style="height: 50px; border: 1.5px solid #BE2C3F; border-radius: 10px; background: #BE2C3F; color: #FFFFFF; font: 700 15px Roboto, sans-serif">Book a free demo</button>
+</div>
+<a href="https://www.wonderchef.com/pages/chef-magic-attend-demo" style="display: flex; align-items: center; justify-content: center; height: 44px; border-radius: 10px; background: #EEF9F1; color: #17803D; font: 600 13.5px Roboto, sans-serif; text-decoration: none">Ask a Chef Magic cook on WhatsApp</a>
+</div><button class="pin" data-i="3" aria-label="Change 4">4</button></section>
+<section class="sec" id="s5" data-i="4"><div style="display: flex; flex-direction: column; gap: 10px; ">
+<div style="font-size: 16px; font-weight: 700">Built for Indian cooking</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>Up to 180&#176;C</b><br>for tadka, browning and bhuna</div><div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>4 blades</b><br>chop, knead atta, stir bhuna, whisk</div><div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>Scale in the jar</b><br>weigh as you add</div><div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>4.7 L, 1800W</b><br>vs 2 L and 1500W in the table</div><div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>2-layer steamer</b><br>momos, idli, fish, veggies</div><div style="background: #F7F7F7; border-radius: 10px; padding: 10px 11px; font-size: 13px; line-height: 1.35"><b>Auto clean</b><br>water rinse and scrubber</div>
+</div>
+</div><button class="pin" data-i="4" aria-label="Change 5">5</button></section>
+<section class="sec" id="s6" data-i="5"><div style="font-size: 16px; font-weight: 700">Made by Chef Magic owners</div>
+<div style="border: 1px solid #ECECEC; border-radius: 12px; padding: 12px; font-size: 13.5px; line-height: 1.45; background: #FAFAFA"><b style="display: block; font-size: 12px; color: #17803D; margin-bottom: 4px">From the Chef Magic community</b>&#8220;Made pav bhaji in Chef Magic today... delicious and easy to make&#8221;</div>
+<div style="font-size: 12.5px; color: #6B6B6B">More posts from owners, newest first</div>
+<a href="https://www.wonderchef.com/products/chef-magic" style="display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 999px; border: 1.5px solid #1A73E8; color: #333333; font: 500 14px Roboto, sans-serif; text-decoration: none">Join Community</a><button class="pin" data-i="5" aria-label="Change 6">6</button></section>
+</div></div>
+<div class="side">
+<div class="dots" id="dots"></div>
+<div id="card"></div>
+<div class="nav"><button id="pv">&#8592; Previous</button><button class="nx" id="nx">Next change &#8594;</button></div>
+</div>
+</div>
+</div>
+<script>
+{
+const C = [{"n": 1, "title": "Show it cooking, not a paused film", "changed": "the page opens on the 3D Chef Magic, and three short clips cut from Wonderchef's own recipe videos sit one tap away: kneading atta, a stirred bhuna, steaming momos.", "num": "79 of every 100 phone views never reach 10% of the page. The muted hero film that fills the first screen takes 12.5% of all taps on the page (35,756) and did not play when tapped in our test.", "tested": "Bombay Shaving Company replaced many product page videos with 3 to 4 use-case videos: conversion +10.4%.", "stat": "79 of 100", "statl": "phone views never reach 10% of the page"}, {"n": 2, "title": "₹32,999 read as seven appliances, by the month", "changed": "under the price, the seven appliances it replaces in Wonderchef's own words, the monthly payment, and the 2-year doorstep warranty beside it.", "num": "phone shoppers turn 0.4 of every 100 carts into orders; desktop turns 7.4. Amazon shows the same robot at No Cost EMI of ₹2,704 a month, this page shows no monthly figure. PROPOSAL: Wonderchef confirms the monthly amount.", "tested": "FableRoom put 0% instalments and the guarantee under the basket button, in a redesign that lifted add to cart 36.7%.", "stat": "0.4 vs 7.4", "statl": "orders per 100 carts, phone against desktop"}, {"n": 3, "title": "Answer “will it cook my food?”", "changed": "a rail of Indian dishes from Chef Magic's own recipe list right under the price, and one recipe count across the page.", "num": "the page gives three counts: 500+ in the title, 400+ in the copy, over 200 in the FAQ. Its FAQ is full of food questions: chole, rice, millet atta, ice. PROPOSAL: Wonderchef confirms the one count.", "tested": "new for this category, so it runs as a 50/50 split before it ships.", "stat": "3 counts", "statl": "500+, 400+ and over 200 recipes on one page"}, {"n": 4, "title": "A demo beside the cart, for film viewers", "changed": "Book a free home demo becomes a full button beside Add to cart, with a WhatsApp chat with a Chef Magic cook under it.", "num": "146,115 visits from the YouTube brand film added to cart 9,702 times and placed 0 orders in 90 days. The launch film shared on WhatsApp turned 554 visits into 22 orders. Film viewers want to see it cook first.", "tested": "Mia by Tanishq added store appointments and pre-book to its product page in a redesign that won its A/B test: conversion +46.8%.", "stat": "0 orders", "statl": "from 146,115 YouTube brand film visits"}, {"n": 5, "title": "The facts that win the comparison, up top", "changed": "the six facts from Wonderchef's own “Chef Magic vs the rest” table move up beside the buttons, as plain text.", "num": "that table sits past half the page, and only 8 of every 100 phone views reach half the page. On desktop, where 18 of 100 do, carts turn into orders about 19 times more often.", "tested": "FableRoom moved specs to the top after its section-click data showed they were the most wanted, part of the redesign that lifted add to cart 36.7%.", "stat": "8 of 100", "statl": "phone views reach half the page, where the comparison table sits"}, {"n": 6, "title": "Proof from owners, not an empty rating", "changed": "posts from Wonderchef's own Chef Magic WhatsApp community sit under the facts, with a Join Community button.", "num": "Chef Magic shows no rating or review count on its page. Visits from WhatsApp placed 22 orders from 554 visits, against 29 orders from 242,893 phone views overall.", "tested": "FableRoom's reviews were reached by only 8.5% of visitors; a review ticker near the top was part of its +36.7% redesign.", "stat": "22 of 554", "statl": "WhatsApp visits that turned into orders"}];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const scr = document.getElementById('scr'), card = document.getElementById('card'), dots = document.getElementById('dots');
+const secs = [...document.querySelectorAll('.sec')];
+dots.innerHTML = C.map((c, i) => `<button data-i="${i}" aria-label="Change ${i + 1}">${i + 1}</button>`).join('') + '<span id="cnt"></span>';
+let a = 0;
+function show(i, scroll) {
+  a = (i + C.length) % C.length; const c = C[a];
+  secs.forEach((s, j) => s.classList.toggle('on', j === a));
+  dots.querySelectorAll('button').forEach((b, j) => b.classList.toggle('on', j === a));
+  document.getElementById('cnt').textContent = (a + 1) + ' of ' + C.length;
+  card.innerHTML = `<div class="card"><div class="k">CHANGE 0${a + 1} OF 0${C.length}</div><div class="st"><b>${esc(c.stat)}</b><span>${esc(c.statl)}</span></div><h2>${esc(c.title)}</h2><p><b>Changed:</b> ${esc(c.changed)}</p><p class="n"><b>The number:</b> ${esc(c.num)}</p><div class="tb"><b>Tested before:</b> ${esc(c.tested)}</div></div>`;
+  if (scroll) { const s = secs[a]; scr.scrollTo({top: s.offsetTop - scr.offsetTop - 8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+}
+secs.forEach((s, j) => s.addEventListener('click', () => { if (j !== a) show(j, true); }));
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i, true); });
+document.getElementById('nx').onclick = () => show(a + 1, true);
+document.getElementById('pv').onclick = () => show(a - 1, true);
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(a + 1, true); if (e.key === 'ArrowLeft') show(a - 1, true); });
+show(0, false);
+}
+</script>
+</body>
+</html>
