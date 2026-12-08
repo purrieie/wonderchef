@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonderchef Venice 3L sample product page | Troopod</title>
+<meta name="description" content="Troopod sample: the Venice 3L pressure cooker product page, six changes built on what a cooker buyer asks before paying.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#F3F1EC;font-family:Inter,system-ui,sans-serif;color:#1C1A17}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 48px}
+.eb{font-size:13px;font-weight:600;letter-spacing:.12em;color:#6B665E;margin:0 0 10px}
+h1{margin:0 0 12px;font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(28px,4vw,42px);line-height:1.1}
+.lead{margin:0 0 30px;font-size:16.5px;line-height:1.55;color:#4F4B45;max-width:960px}
+.main{display:grid;grid-template-columns:414px minmax(0,1fr);gap:56px;align-items:start}
+.phone{background:#fff;border:1px solid #D9D5CD;border-radius:36px;padding:14px 12px 18px;box-shadow:0 20px 50px rgba(40,30,20,.08)}
+.scr{height:780px;overflow-y:auto;scroll-behavior:smooth;margin:0 -4px;padding:0 4px;font-family:Roboto,sans-serif}
+.sec{position:relative;padding:14px 16px;display:flex;flex-direction:column;gap:10px;border-radius:14px;outline:3px solid transparent;outline-offset:-3px;opacity:.5;transition:opacity .25s,outline-color .25s;cursor:pointer}
+.sec.on{opacity:1;outline-color:#BE2C3F;cursor:default}
+.pin{position:absolute;right:6px;top:6px;width:34px;height:34px;border-radius:17px;border:2px solid #fff;background:#8A857D;color:#fff;font:700 14px Inter,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.22);cursor:pointer;z-index:2}
+.sec.on .pin{background:#BE2C3F}
+.side{position:sticky;top:24px;display:flex;flex-direction:column;gap:16px}
+.dots{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dots button{width:44px;height:44px;border-radius:22px;border:1px solid #D9D5CD;background:#fff;font:700 15px Inter,sans-serif;color:#1C1A17;cursor:pointer}
+.dots button.on{background:#BE2C3F;border-color:#BE2C3F;color:#fff}
+.dots span{margin-left:8px;font-size:13px;color:#6B665E}
+.card{background:#fff;border:1px solid #E2DED7;border-radius:20px;padding:28px 30px;display:flex;flex-direction:column;gap:14px;box-shadow:0 10px 30px rgba(40,30,20,.06);animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.k{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:#BE2C3F}
+.st{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding-bottom:14px;border-bottom:1px solid #EEEAE3}
+.st b{font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(38px,5vw,52px);line-height:1;color:#BE2C3F;white-space:nowrap}
+.st span{font-size:15px;line-height:1.4;color:#4F4B45;max-width:300px}
+.st.good b{color:#1E7B46}
+.tb{background:#EEF7F0!important;border-color:#CFE8D6!important}
+.card h2{margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-size:clamp(21px,2.4vw,26px);line-height:1.2;font-weight:600}
+.card p{margin:0;font-size:15.5px;line-height:1.55;color:#2A2723}
+.card p.n{color:#5E5A53}
+.tb{font-size:14.5px;line-height:1.5;color:#5E5A53;background:#F6F4EF;border-radius:10px;padding:12px 14px}
+.tb b{color:#2A2723}
+.nav{display:flex;gap:10px}
+.nav button{flex:1;height:48px;border-radius:12px;border:1px solid #D9D5CD;background:#fff;font:600 15px Inter,sans-serif;color:#1C1A17;cursor:pointer}
+.nav button.nx{background:#BE2C3F;border-color:#BE2C3F;color:#fff}
+@media (max-width:900px){.main{grid-template-columns:1fr;gap:22px}.phone{max-width:414px;margin:0 auto;width:100%}.scr{height:520px}.side{position:static}.wrap{padding:28px 14px 40px}.card{padding:22px 20px}}
+
+.card p b{color:#1C1A17}
+.card .lbl{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:#8A857D;margin-bottom:3px;text-transform:uppercase}
+.card .blk{font-size:15px;line-height:1.55;color:#2A2723}
+.card .blk.n{color:#5E5A53}
+.tb .lbl{color:#1E7B46}
+.prop{font-size:12.5px;color:#8A6D1E;background:#FFF7E0;border:1px solid #F1E2B3;border-radius:8px;padding:8px 10px;line-height:1.45}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.spec div{background:#F7F7F7;border-radius:10px;padding:8px 10px;font-size:12.5px;line-height:1.35;color:#333}
+.spec b{display:block;font-size:13px;color:#1C1A17}
+.spec i{font-style:normal;color:#9A948B}
+.ok{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.4;color:#222}
+.ok svg{flex:none;margin-top:1px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.thumbs div{position:relative;border:1px solid #E3E0DA;border-radius:8px;overflow:hidden;background:#fff}
+.thumbs img{display:block;width:100%;height:62px;object-fit:cover}
+.thumbs .on{outline:2px solid #BE2C3F;outline-offset:-2px}
+.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.sec:not(#s1)>div>:first-child{padding-right:38px}
+.play span{width:26px;height:26px;border-radius:13px;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="eb">TROOPOD &#215; WONDERCHEF &#183; SAMPLE PRODUCT PAGE</p>
+<h1>Venice 3L pressure cooker: what a buyer asks before paying</h1>
+<p class="lead">Six changes to Wonderchef&#8217;s bestseller, each built on a question a cooker buyer has: how it locks, how big and heavy it is, whether it is safe, what happens when the gasket wears out, when it arrives, and whether the reviews are real. Each card gives the problem today, the number from GA4 or Clarity (phone visits from Facebook, 90 days), the change, why, and the Troopod test behind it. Tap a red number or use Next. Items marked PROPOSAL need Wonderchef&#8217;s figures.</p>
+<div class="main">
+<div class="phone"><div style="background:#1F1F1F;color:#fff;font-family:Roboto,sans-serif;font-size:12px;font-weight:500;text-align:center;padding:8px 0;border-radius:22px 22px 0 0">Pay Day Deal &#183; 15% off above &#8377;7,499</div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 2px">
+<button aria-label="Menu" style="width:44px;height:44px;border:none;background:none;padding:0;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+<img src="assets/logo.png" alt="Wonderchef" style="display:block;height:24px;width:auto">
+<button aria-label="Cart" style="width:44px;height:44px;border:none;background:none;padding:0;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#222222" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1.2 12H6.2L5 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button>
+</div><div class="scr" id="scr">
+<section class="sec" id="s1" data-i="0"><div style="display:flex;flex-direction:column;gap:9px"><div style="position:relative;background:#F6F5F2;border-radius:14px">
+<img src="assets/v1.jpg" alt="Venice 3L outer lid pressure cooker" style="display:block;width:100%;height:330px;object-fit:contain;border-radius:14px">
+<div style="position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;background:rgba(34,34,34,.85);color:#fff;font-size:12.5px;font-weight:500;padding:7px 12px;border-radius:16px"><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg> How the lid locks and opens, 10 sec</div>
+</div>
+<div class="thumbs"><div class="on"><img src="assets/v1.jpg" alt=""></div><div><img src="assets/v4.jpg" alt=""><div class="play"><span><svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div></div><div><img src="assets/v3.jpg" alt=""></div><div><img src="assets/v5.jpg" alt=""></div></div>
+<div style="font-size:12px;color:#6B6B6B">Slide 2 is the clip; slides 3 and 4 are Wonderchef&#8217;s own safety and stove slides</div></div><button class="pin" data-i="0" aria-label="Change 1">1</button></section>
+<section class="sec" id="s2" data-i="1"><div style="display:flex;flex-direction:column;gap:9px"><h2 style="margin:0;font-size:19px;line-height:1.3;font-weight:700">Venice Stainless-steel Pressure Cooker, 3L, Outer Lid</h2>
+<div style="display:flex;align-items:baseline;gap:10px">
+<span style="font-size:26px;font-weight:700">&#8377;1,399</span>
+<span style="font-size:14px;color:#6B6B6B;text-decoration:line-through">MRP &#8377;2,530</span>
+<span style="font-size:12.5px;font-weight:700;color:#3F7300;background:#EAF4DC;padding:3px 7px;border-radius:6px">Save 45%</span></div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<button style="height:48px;border:1.5px solid #BE2C3F;border-radius:10px;background:#FFF5F6;color:#1C1A17;font:600 13.5px Roboto,sans-serif;text-align:left;padding:0 12px">3L &#183; &#8377;1,399</button>
+<button style="height:48px;border:1px solid #D9D5CD;border-radius:10px;background:#fff;color:#6B6B6B;font:500 13.5px Roboto,sans-serif;text-align:left;padding:0 12px">5L &#183; &#8377;1,499</button></div>
+<div class="spec"><div><b>Cooks for</b><i>people, from Wonderchef</i></div><div><b>Weight</b><i>kg, from Wonderchef</i></div><div><b>Height &#215; width</b><i>cm, from Wonderchef</i></div><div><b>Tri-ply base</b><i>thickness, from Wonderchef</i></div><div><b>Body</b><i>steel grade, from Wonderchef</i></div><div><b>Capacity</b>3 litres</div></div></div><button class="pin" data-i="1" aria-label="Change 2">2</button></section>
+<section class="sec" id="s3" data-i="2"><div style="display:flex;flex-direction:column;gap:9px"><div style="font-size:15px;font-weight:700">Before you ask</div>
+<div class="ok"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7B46" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>ISI certified</b></span></div>
+<div class="ok"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7B46" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Pressure release valve</b> and <b>gasket release system</b></span></div>
+<div class="ok"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7B46" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Works on <b>gas, induction, ceramic and electric</b> stoves</span></div></div><button class="pin" data-i="2" aria-label="Change 3">3</button></section>
+<section class="sec" id="s4" data-i="3"><div style="display:flex;flex-direction:column;gap:9px"><div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+<button style="height:50px;border:1.5px solid #BE2C3F;border-radius:10px;background:#fff;color:#BE2C3F;font:700 15px Roboto,sans-serif">Add to cart</button>
+<button style="height:50px;border:1.5px solid #BE2C3F;border-radius:10px;background:#BE2C3F;color:#fff;font:700 15px Roboto,sans-serif">Buy it now</button></div>
+<div style="background:#F7F7F7;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.45"><b>In the box:</b> cooker, stainless steel lid, gasket, whistle</div>
+<label style="display:flex;align-items:center;gap:10px;border:1px dashed #C9C4BB;border-radius:10px;padding:10px 12px;font-size:13px"><span style="width:18px;height:18px;border:1.5px solid #8A857D;border-radius:4px;flex:none"></span>Add a spare gasket and whistle</label></div><button class="pin" data-i="3" aria-label="Change 4">4</button></section>
+<section class="sec" id="s5" data-i="4"><div style="display:flex;flex-direction:column;gap:9px"><div style="display:flex;gap:8px"><div style="flex:1;height:44px;border:1px solid #D9D5CD;border-radius:10px;display:flex;align-items:center;padding:0 12px;font-size:14px">110001</div><button style="height:44px;padding:0 16px;border:none;border-radius:10px;background:#222;color:#fff;font:600 13px Inter,sans-serif">Check</button></div>
+<div style="font-size:13.5px;line-height:1.5;color:#222"><b>Arrives Mon, 14 Dec</b> &#183; 5-year warranty &#183; replacement for manufacturing defects</div></div><button class="pin" data-i="4" aria-label="Change 5">5</button></section>
+<section class="sec" id="s6" data-i="5"><div style="display:flex;flex-direction:column;gap:9px"><div style="display:flex;align-items:baseline;justify-content:space-between"><div style="font-size:16px;font-weight:700">Customer reviews</div><div style="font-size:12.5px;color:#6B6B6B">real count, duplicates removed</div></div>
+<div style="border:1px solid #ECECEC;border-radius:12px;padding:12px;background:#FAFAFA;display:flex;gap:12px;align-items:center">
+<div style="width:64px;height:64px;border-radius:10px;background:#E9E6E0;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#8A857D;text-align:center">buyer photo</div>
+<div style="flex:1"><div style="font-size:12px;font-weight:700;color:#17803D;margin-bottom:6px">Verified buyer</div><div style="height:8px;border-radius:4px;background:#E3E0DA;margin-bottom:6px"></div><div style="height:8px;border-radius:4px;background:#E3E0DA;width:70%"></div></div></div></div><button class="pin" data-i="5" aria-label="Change 6">6</button></section>
+</div></div>
+<div class="side">
+<div class="dots" id="dots"></div>
+<div id="card"></div>
+<div class="nav"><button id="pv">&#8592; Previous</button><button class="nx" id="nx">Next change &#8594;</button></div>
+</div>
+</div>
+</div>
+<script>
+{
+const C = [{"stat": "431 taps", "statl": "on the gallery, the third most tapped part of the page", "tone": "bad", "title": "Show how the outer lid locks and opens", "prob": "The title says Outer Lid, but nothing on the page shows how to place, turn and lock the lid, or how to let the steam out and open it. One photo shows the lid in a hand.", "data": "Clarity, phone visits from Facebook to this page, 90 days: the gallery takes 431 taps, 288 of them as the first tap of a visit. In two of the recordings we watched, shoppers swiped the gallery for 20 to 50 seconds. Three-star reviews on the page say the lid takes a few tries to lock.", "change": "A 10-second clip as gallery slide 2: place the lid, turn, line up the handles, lock; then lift the whistle, let the steam out, open.", "why": "Locking and opening it safely is the first thing a cooker buyer pictures doing, and a still photo cannot show it.", "src": "Bombay Shaving Company replaced many product page videos with 3 to 4 short how-to-use videos: conversion +10.4% (before and after, not an A/B test)."}, {"stat": "0 kg", "statl": "the weight in the store's own product data; the page gives no weight, size or serving count", "tone": "bad", "title": "Say who 3L is for, how big and how heavy it is", "prob": "The page says 3L and nothing else about size: no serving count, no height or width, no weight, no base thickness and no steel grade for the body. Wonderchef's own inner-lid Venice 3L page says “for 4-5 People”; Hawkins lists persons, base size, base thickness and weight on every cooker.", "data": "The product details tabs take 669 taps (2.42%) from shoppers looking for specs. Description and Specification sit about two thirds down the page, which only about 1 in 4 phone visitors reach (Clarity scroll map). Reviews on the page say “Heavy to lift when full” and “Lid is a bit heavy”.", "change": "One block under the price: cooks for how many people, weight, height and width, base thickness and body steel grade. Beside it, a 3L or 5L choice: the 5L is ₹1,499, ₹100 more (out of stock on 8 Dec 2026).", "why": "Buyers choose between 3L and 5L by how many people they cook for, and a stated weight answers the “too heavy” worry before it turns into a reason to wait.", "src": "FableRoom put dimensions above the price as one of 9 changes: add to cart 1.79% to 2.44% (+36.7%, before and after). Mia by Tanishq added a size guide as one of 14 changes that won an A/B test: conversion +46.8%.", "prop": "PROPOSAL: Wonderchef supplies the serving count, weight, size, base thickness and steel grade. None is published on the page today."}, {"stat": "8.40% vs 0.60%", "statl": "of all taps go to the chat bubbles, against Add to cart", "tone": "bad", "title": "Answer “Is it safe?” and “Will it work on my stove?” next to the price", "prob": "Three chat bubbles cover the cooker photo: “Is this cooker safe with high pressure?”, “Which stoves is it compatible with?” and “Check all available offers!”. The answers exist, but in the long title, gallery slides 3 and 4 and the collapsed Description.", "data": "Clarity: the chat is the most tapped item on the page, 2,319 taps (8.40%), and the most common first tap (613). Add to cart gets 165 taps (0.60%).", "change": "Remove the bubbles from this page. Put three fixed lines under the price: ISI certified; pressure release valve and gasket release system; works on gas, induction, ceramic and electric stoves.", "why": "The shopper gets the answer without opening a chat, and the cooker photo is no longer covered.", "src": "FableRoom moved key highlights into the buy box as part of its +36.7% add to cart redesign (before and after)."}, {"stat": "0", "statl": "spare gaskets or whistles for Venice in the store; Health Guard, Nigella and Taurus each have them", "tone": "bad", "title": "Show what is in the box and where to get a spare gasket and whistle", "prob": "The box holds the cooker, the lid, one gasket and one whistle, but that is listed only in the collapsed Specification. The gasket material is not stated. The store sells spare gaskets and whistles for its Health Guard, Nigella and Taurus cookers (₹88 to ₹269), and none for Venice.", "data": "Store search, 8 Dec 2026. Reviews on the page mention the gasket moving and steam leaking, and a whistle that did not blow properly on first use.", "change": "Show the box contents with a photo next to Add to cart, state the gasket material, and offer “Add a spare gasket and whistle” once Wonderchef lists Venice spares.", "why": "A cooker is a five-year purchase. Knowing that the parts that wear out can be replaced removes a reason to hesitate, and adds a small item to the order.", "src": "Navvyad added Frequently Bought Together to its product page: items per cart +15.8%, order value +7.1% (before and after).", "prop": "PROPOSAL: Wonderchef lists Venice spares and confirms the gasket material."}, {"stat": "2 days vs 3 to 5", "statl": "delivery promised on the page, against the pincode result for 110001", "tone": "bad", "title": "Make the delivery, warranty and EMI lines agree", "prob": "The page says “delivery in 2 days”; the pincode check for 110001 says “Arrives in 3-5 business days”. An offer card says “No cost EMI starting from ₹3000” on a ₹1,399 cooker and does nothing when tapped. The 5-year warranty sits in the title with “T&C apply”; the return policy (replacement for manufacturing defects, no cash refund) is only a footer link.", "data": "Clarity: the pincode box is the second most tapped item on the page, 1,164 taps (4.22%) and 438 first taps.", "change": "One line under Add to cart: the delivery date from the pincode check, the 5-year warranty and replacement for manufacturing defects. Remove the ₹3,000 EMI card from products under ₹3,000.", "why": "These are the last checks before paying, and today each of them has two different answers on the same page.", "src": "Mia by Tanishq added a pincode check as one of 14 changes that won an A/B test: conversion +46.8%. FableRoom put the guarantee, returns and instalments under the buy button in its +36.7% redesign."}, {"stat": "105 × 2", "statl": "the same 105 reviews, posted on 17 Feb and again on 17 Mar 2026", "tone": "bad", "title": "Show the real review count, verified and with photos", "prob": "The page shows 4.6 from 216 reviews. 210 of them are the same 105 reviews posted twice, word for word; the other 6 are from September 2025. None is marked as a verified buyer, none has a photo, and none is below 3 stars.", "data": "Judge.me data for this product, read 8 Dec 2026: 111 different reviews behind the count of 216.", "change": "Remove the duplicates so the count is the real one, turn on the verified buyer badge, and ask buyers for a photo after delivery.", "why": "A shopper who scrolls the reviews meets the same text twice, which undercuts every other claim on the page.", "src": "Mia by Tanishq added a reviews block as one of 14 changes that won an A/B test: conversion +46.8%."}];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const scr = document.getElementById('scr'), card = document.getElementById('card'), dots = document.getElementById('dots');
+const secs = [...document.querySelectorAll('.sec')];
+dots.innerHTML = C.map((c, i) => `<button data-i="${i}" aria-label="Change ${i + 1}">${i + 1}</button>`).join('') + '<span id="cnt"></span>';
+let a = 0;
+function show(i, scroll) {
+  a = (i + C.length) % C.length; const c = C[a];
+  secs.forEach((s, j) => s.classList.toggle('on', j === a));
+  dots.querySelectorAll('button').forEach((b, j) => b.classList.toggle('on', j === a));
+  document.getElementById('cnt').textContent = (a + 1) + ' of ' + C.length;
+  card.innerHTML = `<div class="card"><div class="k">CHANGE 0${a + 1} OF 0${C.length}</div><div class="st ${c.tone}"><b>${esc(c.stat)}</b><span>${esc(c.statl)}</span></div><h2>${esc(c.title)}</h2>`
+    + `<div class="blk"><span class="lbl">Problem now</span>${esc(c.prob)}</div>`
+    + `<div class="blk n"><span class="lbl">What the data shows</span>${esc(c.data)}</div>`
+    + `<div class="blk"><span class="lbl">Change</span>${esc(c.change)}</div>`
+    + `<div class="blk n"><span class="lbl">Why</span>${esc(c.why)}</div>`
+    + (c.prop ? `<div class="prop">${esc(c.prop)}</div>` : '')
+    + `<div class="tb"><span class="lbl">Tested before</span>${esc(c.src)}</div></div>`;
+  if (scroll) { const s = secs[a]; scr.scrollTo({top: s.offsetTop - scr.offsetTop - 8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); }
+}
+secs.forEach((s, j) => s.addEventListener('click', () => { if (j !== a) show(j, true); }));
+dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(+b.dataset.i, true); });
+document.getElementById('nx').onclick = () => show(a + 1, true);
+document.getElementById('pv').onclick = () => show(a - 1, true);
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(a + 1, true); if (e.key === 'ArrowLeft') show(a - 1, true); });
+show(0, false);
+}
+</script>
+</body>
+</html>
