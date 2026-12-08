@@ -428,6 +428,33 @@ p.fix b{color:var(--green)}
 .test dt{color:#fff;font-weight:600}.test dd{margin:0;color:var(--muted)}
 @media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}.cols2,.tests{grid-template-columns:1fr}.test dl{grid-template-columns:1fr}.test dt{margin-top:4px}}
 
+/* Phase 8 colour code: red = problem, green = working, gray = context */
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0 4px;font-size:13px;color:var(--muted)}
+.lg{display:inline-flex;align-items:center;gap:8px}.lg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.lg.r i{background:var(--red)}.lg.g i{background:var(--green)}.lg.m i{background:#5a5a66}
+.kpis{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kpi.bad{background:var(--red-bg);border-color:var(--red-line)}.kpi.bad b{color:var(--red)}
+.kpi.good{background:var(--green-bg);border-color:var(--green-line)}.kpi.good b{color:var(--green)}
+.br.r .bt i{background:var(--red)}.br.r b{color:var(--red)}
+.br.g .bt i{background:var(--green)}.br.g b{color:var(--green)}
+.br.n .bt i{background:#55555f}.br.n b{color:var(--muted)}
+.br.g .bl{color:var(--green)}
+.tbl td.g{color:var(--green);font-weight:600}.tbl td.mt,.tbl tr.mt td{color:var(--muted-2)}
+.tbl.fn tr.bad td{background:rgba(240,104,90,.07)}.tbl.fn tr.good td{background:rgba(74,222,128,.06)}
+.tbl.fn tr.hl td{background:rgba(240,104,90,.11)}
+.tbl.fn tr.mt td.r{color:var(--red)}
+.rk{background:#24242e;color:var(--muted)}.rk.g{background:rgba(74,222,128,.16);color:var(--green)}.rk.r{background:rgba(240,104,90,.18);color:var(--red)}.rk.m{background:#24242e;color:var(--muted-2)}
+.tbl.bench td.ov b{font-size:15px}.tbl.bench td.ov.g b{color:var(--green)}.tbl.bench td.ov.r b{color:var(--red)}.tbl.bench td.ov.m b{color:var(--muted)}
+.okbox{background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:18px 22px;margin-top:18px}
+.okbox .tag{font-family:var(--mono);font-size:12.5px;color:var(--green);margin-bottom:8px}
+.okbox .kv li{color:var(--muted)}.okbox .kv b{color:#fff}
+.gn{color:var(--green);font-weight:700}
+.tldr-stat b{color:var(--red)}
+.score b{color:#fff}
+details .lrow .tag,details .lrow .ln{color:var(--muted-2)}
+.note{color:var(--muted-2)}
+@media(max-width:820px){.kpis{grid-template-columns:1fr 1fr}.kpi.good{grid-column:1/-1}}
+
 .pdpwrap{margin-top:8px;border:1px solid rgba(124,107,245,.45);background:var(--purple-bg);border-radius:14px;padding:22px 22px 18px}.pdphead{margin-bottom:16px}#pdp-embed{width:100%;border:0;border-radius:10px;background:#F3F1EC;display:block;height:1240px}</style>
 </head>
 <body>
@@ -496,21 +523,21 @@ p.fix b{color:var(--green)}
 <section id="goal">
 <div class="wrap">
   <div class="eyebrow">01 &nbsp;·&nbsp; <b>Goal</b></div>
-  <h2>Every shopper Wonderchef pays to reach should land on a page that <em>answers them before they leave</em></h2>
-  <p class="lede">Wonderchef ranks for 8 of 10 buying searches on Google India and runs about 170 live Meta ads, yet 0.725% of web sessions buy. Its biggest launch, Chef Magic, gets 250,000 product views and adds to cart at 3.1% on phones. Five problems found on the live site, each tied to a fix.</p>
+  <h2>Turn more of Wonderchef's paid visits <em>into orders</em></h2>
+  <p class="lede">Wonderchef ranks for 8 of 10 buying searches on Google India and runs about 170 live Meta ads, but only 0.725% of website visits end in an order. Chef Magic, its biggest launch, has 250,000 product views and a phone add to cart rate of 3.1%. This report sets out five problems on the live site and the fix for each.</p>
 
   <div class="stats">
     <div class="stat"><b>5</b><span>Problems</span></div>
     <div class="stat"><b>4</b><span>Workstreams</span></div>
-    <div class="stat"><b>1</b><span>Full-stack growth team</span></div>
+    <div class="stat"><b>1</b><span>Team for all of it</span></div>
   </div>
 
   <div class="goals five">
-    <div class="goal"><div class="tag">GOAL 01</div><p>Turn Chef Magic&#x27;s film traffic into demos and orders: price, proof and a demo path in the first phone screen.</p></div>
-    <div class="goal"><div class="tag">GOAL 02</div><p>Let a buyer turn Chef Magic, open it into its 14 parts and check its size before paying ₹32,999.</p></div>
-    <div class="goal"><div class="tag">GOAL 03</div><p>Pass Google&#x27;s real-user speed test on the home page, the bestsellers and the collections ads point to.</p></div>
+    <div class="goal"><div class="tag">GOAL 01</div><p>Turn Chef Magic&#x27;s video ad traffic into demos and orders, with the price, rating and a demo button in the first phone screen.</p></div>
+    <div class="goal"><div class="tag">GOAL 02</div><p>Let buyers turn Chef Magic, see its 14 parts and check its size before paying ₹32,999.</p></div>
+    <div class="goal"><div class="tag">GOAL 03</div><p>Pass Google&#x27;s real-user speed test on the home page, the bestsellers and the collections that ads open.</p></div>
     <div class="goal"><div class="tag">GOAL 04</div><p>Get Wonderchef into AI shortlists for air fryers and mixer grinders, with product data that matches the page.</p></div>
-    <div class="goal"><div class="tag">GOAL 05</div><p>Make every ad land on a page that shows the offer it promised, and retire the summer sale still running in December.</p></div>
+    <div class="goal"><div class="tag">GOAL 05</div><p>Send every ad to a page that shows the same offer, and stop the summer sale ad still running in December.</p></div>
   </div>
 </div>
 </section>
@@ -520,14 +547,14 @@ p.fix b{color:var(--green)}
 <div class="wrap">
   <div class="tldr-head">
     <div class="tldr-label">SUMMARY</div>
-    <p>The sequence below is built for the fastest payback: fix the pages buyers already reach, then the speed and visibility under them, then the pages the ads open.</p>
+    <p>The order below starts with the fixes that will recover the most orders soonest: first the pages buyers already visit, then speed and search, then the pages ads open.</p>
   </div>
 
   <div class="tldr-grid">
     <div class="tldr-stat"><b>3.1% vs 6.0%</b><span>Chef Magic add to cart, phone vs desktop, on 250,000 product views</span></div>
-    <div class="tldr-stat"><b>0 of 3</b><span>Pages passing Google&#x27;s real-user speed test. Agaro, Prestige and Borosil pass 1 of 3 each</span></div>
-    <div class="tldr-stat"><b>0 of 2</b><span>ChatGPT top 5 lists for air fryers and mixer grinders that name Wonderchef</span></div>
-    <div class="tldr-stat"><b>21 Jul</b><span>Start date of a Summer Sale ad still live in December, landing on a different offer</span></div>
+    <div class="tldr-stat"><b>0 of 3</b><span>Pages that pass Google&#x27;s real-user speed test. Agaro, Prestige and Borosil pass 1 of 3 each</span></div>
+    <div class="tldr-stat"><b>0 of 2</b><span>ChatGPT top 5 lists for air fryers and mixer grinders that include Wonderchef</span></div>
+    <div class="tldr-stat"><b>21 Jul</b><span>Start date of a Summer Sale ad still live in December, which opens a page with a different offer</span></div>
   </div>
 
   <div class="tldr-cta">
@@ -544,80 +571,82 @@ p.fix b{color:var(--green)}
 <div class="wrap">
   <div class="eyebrow">02 &nbsp;·&nbsp; <b>Problems</b></div>
   <h2>Five problems found on the <em>live Wonderchef site</em></h2>
-  <p class="lede">Found by walking wonderchef.com on a phone from the ad to the cart, with GA4 and Clarity for 90 days, 36 PageSpeed runs, the Meta Ad Library, Google India rankings, ChatGPT, and the same checks on Agaro, Prestige and Borosil. Each maps to a fix in the solutions section.</p>
+  <p class="lede">We went through wonderchef.com on a phone from ad to cart, and used 90 days of GA4 and Clarity data, 36 PageSpeed tests, the Meta Ad Library, Google India rankings and ChatGPT. We ran the same checks on Agaro, Prestige and Borosil. Each problem has a matching fix in the Solutions section.</p>
+  <div class="legend"><span class="lg r"><i></i>Red: a problem</span><span class="lg g"><i></i>Green: working well</span><span class="lg m"><i></i>Gray: context or lower impact</span></div>
 
   <!-- P3 CRO -->
   <div class="prob">
     <div class="prob-top">
-      <div class="prob-tag">PROBLEM 01 &nbsp;&middot;&nbsp; CONVERSION BARRIERS</div>
+      <div class="prob-tag">PROBLEM 01 &nbsp;&middot;&nbsp; CONVERSION</div>
       <a class="pill" href="#sol-troocro">Solved by TrooCRO &rarr;</a>
     </div>
-    <h3>A ₹32,999 robot that buyers meet in a film, on a page that hides the price, the proof and the demo</h3>
-    <p>Chef Magic is Wonderchef&#x27;s most viewed product and its weakest phone funnel. The numbers below show where shoppers leave and who buys; the tests that follow come from them. Below the tests are the six barriers our page walk found, with their evidence.</p>
+    <h3>Chef Magic is the most viewed product but sells worst on phones</h3>
+    <p>Chef Magic has 250,000 product views in 90 days, more than any other Wonderchef product, but phones turn only 0.4 of every 100 carts into orders. The data below shows where shoppers leave and who buys. The four tests come from this data. After them are the six issues we found on the page, each with its evidence.</p>
 
     <div class="crotop">
-      <div class="crotop-h">The Chef Magic funnel, from GA4 and Clarity</div>
+      <div class="crotop-h">Where Chef Magic shoppers leave, and who buys (GA4 and Clarity, 90 days)</div>
       <div class="kpis">
-        <div class="kpi"><b>97%</b><span>of Chef Magic's product views are on phones, yet phones bring in only 29 of its 62 orders</span></div>
-        <div class="kpi"><b>0.4 vs 7.4</b><span>orders per 100 carts, phone against desktop. Phone shoppers add it to cart, then do not pay</span></div>
-        <div class="kpi"><b>79 of 100</b><span>phone views never reach 10% of the page. 65 of them stop between 5% and 10%, the first screen with the paused hero film</span></div>
-        <div class="kpi"><b>0 orders</b><span>from 146,115 brand film visits that added to cart 9,702 times. 22 orders from 554 WhatsApp visits</span></div>
+        <div class="kpi bad"><b>97%</b><span>of Chef Magic views are on phones, but phones bring only 29 of its 62 orders</span></div>
+        <div class="kpi bad"><b>0.4 vs 7.4</b><span>orders per 100 carts, phone against desktop. Phone shoppers add to cart but do not pay</span></div>
+        <div class="kpi bad"><b>79 of 100</b><span>phone views never reach 10% of the page. 65 of them stop between 5% and 10%, on the first screen</span></div>
+        <div class="kpi bad"><b>0 orders</b><span>from 146,115 YouTube video ad visits, which added to cart 9,702 times</span></div>
+        <div class="kpi good"><b>22 orders</b><span>from just 554 visits via a launch video shared on WhatsApp</span></div>
       </div>
       <div class="cols2">
-        <div><div class="cap">Where the phone shopper leaves the page (Clarity, share of phone views reaching each depth)</div>
-          <div class="bars"><div class="br"><span class="bl">5% of page</span><span class="bt"><i style="width:86%"></i></span><b>86%</b></div><div class="br"><span class="bl">10% of page</span><span class="bt"><i style="width:21%"></i></span><b>21%</b></div><div class="br"><span class="bl">20%</span><span class="bt"><i style="width:16%"></i></span><b>16%</b></div><div class="br"><span class="bl">30%</span><span class="bt"><i style="width:13%"></i></span><b>13%</b></div><div class="br"><span class="bl">50%</span><span class="bt"><i style="width:8%"></i></span><b>8%</b></div><div class="br"><span class="bl">End</span><span class="bt"><i style="width:1%"></i></span><b>1%</b></div></div>
-          <p class="note">On desktop, 76% reach 10% of the page. The phone loss is the first screen: four bars, two chat bubbles and a muted hero film that sat paused at 2.9s in our test, yet takes 12.5% of every tap on the page (35,756 taps).</p></div>
+        <div><div class="cap">How far down the page phone visitors scroll (Clarity, % of phone views)</div>
+          <div class="bars"><div class="br n"><span class="bl">5% of page</span><span class="bt"><i style="width:86%"></i></span><b>86%</b></div><div class="br r"><span class="bl">10% of page</span><span class="bt"><i style="width:21%"></i></span><b>21%</b></div><div class="br r"><span class="bl">20%</span><span class="bt"><i style="width:16%"></i></span><b>16%</b></div><div class="br r"><span class="bl">30%</span><span class="bt"><i style="width:13%"></i></span><b>13%</b></div><div class="br r"><span class="bl">50%</span><span class="bt"><i style="width:8%"></i></span><b>8%</b></div><div class="br r"><span class="bl">End</span><span class="bt"><i style="width:1%"></i></span><b>1%</b></div><div class="br g"><span class="bl">Desktop, 10%</span><span class="bt"><i style="width:76%"></i></span><b>76%</b></div></div>
+          <p class="note">On desktop, 76% reach 10% of the page. On phones, most visitors leave on the first screen, which shows four bars, two chat bubbles and a muted video that stayed paused at 2.9s in our test. That video still gets 12.5% of all taps on the page (35,756).</p></div>
         <div><table class="tbl fn"><thead><tr><th>Chef Magic, 90 days</th><th>Phone</th><th>Desktop</th></tr></thead><tbody>
-<tr><td>Product views</td><td>242,893</td><td>7,398</td></tr>
-<tr><td>Add to cart</td><td>7,547 <span class="mut">(3.1% of views)</span></td><td>447 <span class="mut">(6.0%)</span></td></tr>
-<tr><td>Orders</td><td>29</td><td>33</td></tr>
+<tr class="mt"><td>Product views</td><td>242,893</td><td>7,398</td></tr>
+<tr><td>Add to cart</td><td class="r">7,547 <span class="mut">(3.1% of views)</span></td><td class="g">447 <span class="mut">(6.0%)</span></td></tr>
+<tr><td>Orders</td><td class="r">29</td><td class="g">33</td></tr>
 <tr><td>Orders per 100 carts</td><td class="r"><b>0.4</b></td><td class="g"><b>7.4</b></td></tr>
-<tr><td>Revenue</td><td>&#8377;9.6 lakh</td><td>&#8377;10.9 lakh</td></tr></tbody></table><p class="note">Desktop is 3% of the views and earns more than half the revenue. The phone page loses the shopper twice: before the scroll, and again after the cart.</p></div>
+<tr><td>Revenue</td><td>&#8377;9.6 lakh</td><td class="g">&#8377;10.9 lakh</td></tr></tbody></table><p class="note">Desktop has 3% of the views and more than half the revenue. Phone shoppers drop off twice: on the first screen, and again after adding to cart.</p></div>
       </div>
       <div class="cols2">
         <div><table class="tbl fn"><thead><tr><th>Where Chef Magic visitors come from</th><th>Visits</th><th>Carts per 100 visits</th><th>Orders</th></tr></thead><tbody>
-<tr><td>YouTube brand film, 5 campaigns <span class="mut">(2.5 to 3.6 min on page)</span></td><td>146,115</td><td>6.6</td><td class="r"><b>0</b></td></tr>
-<tr><td>Demand Gen, static creatives</td><td>57,668</td><td>0.7</td><td class="r"><b>0</b></td></tr>
-<tr><td>Performance Max</td><td>26,713</td><td>2.0</td><td>13</td></tr>
-<tr><td>Google Search for Chef Magic</td><td>1,207</td><td>11.4</td><td class="g"><b>7</b></td></tr>
-<tr><td>Launch film shared on WhatsApp</td><td>554</td><td>61</td><td class="g"><b>22</b></td></tr></tbody></table><p class="note">The film works: its visitors stay two and a half to three and a half minutes and add to cart more often than the site average. They do not pay on the spot. The people who buy came looking for Chef Magic, or heard about it from someone they trust. GA4 last click, so view-through orders from YouTube are not counted.</p></div>
-        <div><table class="tbl fn"><thead><tr><th>Wonderchef hero products, phone</th><th>Price</th><th>Views</th><th>Add to cart</th><th>Orders per 100 carts</th></tr></thead><tbody>
-<tr><td>Venice 3L cooker</td><td>&#8377;1,399</td><td>55,595</td><td>12.2%</td><td class="g">13.6</td></tr>
-<tr><td>Nutri-blend Activ</td><td>&#8377;1,899</td><td>40,388</td><td>12.3%</td><td class="g">12.1</td></tr>
-<tr><td>Evita 6.5L air fryer</td><td>&#8377;5,699</td><td>27,839</td><td>7.4%</td><td>4.4</td></tr>
-<tr><td>Regalia bean to cup</td><td>&#8377;22,999</td><td>5,215</td><td>5.6%</td><td>3.4</td></tr>
-<tr><td>Roti Magic 2.0</td><td>&#8377;79,999</td><td>89,399</td><td>4.2%</td><td>2.4</td></tr>
-<tr class="hl"><td><b>Chef Magic</b></td><td>&#8377;32,999</td><td><b>242,893</b></td><td class="r">3.1%</td><td class="r"><b>0.4</b></td></tr></tbody></table><p class="note">Chef Magic has the most phone views of any Wonderchef product and the weakest phone funnel. Roti Magic 2.0 costs more than twice as much and turns six times more phone carts into orders, so price alone is not what stops Chef Magic.</p></div>
+<tr class="bad"><td>YouTube video ads, 5 campaigns <span class="mut">(2.5 to 3.6 min on page)</span></td><td>146,115</td><td>6.6</td><td class="r"><b>0</b></td></tr>
+<tr class="bad"><td>Demand Gen, image ads</td><td>57,668</td><td class="r">0.7</td><td class="r"><b>0</b></td></tr>
+<tr class="mt"><td>Performance Max</td><td>26,713</td><td>2.0</td><td>13</td></tr>
+<tr class="good"><td>Google search for Chef Magic</td><td>1,207</td><td class="g">11.4</td><td class="g"><b>7</b></td></tr>
+<tr class="good"><td>Launch video shared on WhatsApp</td><td>554</td><td class="g">61</td><td class="g"><b>22</b></td></tr></tbody></table><p class="note">Video ad visitors stay 2.5 to 3.6 minutes and add to cart more often than the site average, but they do not buy on that visit. The people who buy searched for Chef Magic or were sent the link by someone they know. GA4 counts the last click only, so orders placed later after watching a YouTube ad are not counted here.</p></div>
+        <div><table class="tbl fn"><thead><tr><th>Top Wonderchef products, phone</th><th>Price</th><th>Views</th><th>Add to cart</th><th>Orders per 100 carts</th></tr></thead><tbody>
+<tr class="good"><td>Venice 3L cooker</td><td>&#8377;1,399</td><td>55,595</td><td>12.2%</td><td class="g"><b>13.6</b></td></tr>
+<tr class="good"><td>Nutri-blend Activ</td><td>&#8377;1,899</td><td>40,388</td><td>12.3%</td><td class="g"><b>12.1</b></td></tr>
+<tr class="mt"><td>Evita 6.5L air fryer</td><td>&#8377;5,699</td><td>27,839</td><td>7.4%</td><td>4.4</td></tr>
+<tr class="mt"><td>Regalia bean to cup</td><td>&#8377;22,999</td><td>5,215</td><td>5.6%</td><td>3.4</td></tr>
+<tr class="mt"><td>Roti Magic 2.0</td><td>&#8377;79,999</td><td>89,399</td><td>4.2%</td><td>2.4</td></tr>
+<tr class="hl bad"><td><b>Chef Magic</b></td><td>&#8377;32,999</td><td><b>242,893</b></td><td class="r">3.1%</td><td class="r"><b>0.4</b></td></tr></tbody></table><p class="note">Chef Magic has the most phone views of any Wonderchef product and the lowest phone conversion. Roti Magic 2.0 costs more than twice as much and converts six times more phone carts into orders, so price is not the main reason.</p></div>
       </div>
-      <div class="crotop-h" style="margin-top:30px">What we would test first on Chef Magic</div>
-      <div class="tests"><div class="test"><div class="tn">TEST 01</div><h4>A demo as the second button, for film visitors</h4><p>Book a free home demo as a full button beside Add to cart, with a WhatsApp chef chat for those who want to ask first. Every demo booked from the film campaigns is tracked as a conversion.</p><dl><dt>Why</dt><dd>146,115 film visits added to cart 9,702 times and placed no order, while the launch film shared on WhatsApp turned 554 visits into 22 orders. A ₹32,999 robot is bought after seeing it cook, not on a first visit.</dd><dt>Measure</dt><dd>Demo bookings from the five film campaigns, and demo to order within 30 days.</dd><dt>Troopod evidence</dt><dd>Mia by Tanishq: a product page redesign that added store appointments and pre-book won its A/B test, +46.8% conversion.</dd></dl></div><div class="test"><div class="tn">TEST 02</div><h4>Show it cooking in the first screen</h4><p>Replace the paused film with the 3D robot and three short clips cut from Wonderchef&#x27;s own recipe videos: kneading atta, a bhuna, steaming momos. Price stays in the same screen.</p><dl><dt>Why</dt><dd>79 of every 100 phone views never reach 10% of the page, and the film that fills the first screen is the most tapped element on it without playing.</dd><dt>Measure</dt><dd>Share of phone views reaching 10% of the page (21% today) and phone add to cart (3.1%).</dd><dt>Troopod evidence</dt><dd>Bombay Shaving Company: many product page videos replaced with 3 to 4 use-case videos, conversion +10.4%.</dd></dl></div><div class="test"><div class="tn">TEST 03</div><h4>₹32,999 read as seven appliances and a monthly amount</h4><p>Under the price: the cooktop, mixer, chopper, stirrer, steamer, pot and kneader it replaces, the EMI per month, and the 2-year doorstep warranty beside Buy, not in the comparison table at the bottom.</p><dl><dt>Why</dt><dd>Phone carts turn into orders 0.4 times per 100 against 7.4 on desktop. Amazon shows the same robot with No Cost EMI of ₹2,704 a month; this page shows no monthly figure.</dd><dt>Measure</dt><dd>Phone orders per 100 carts.</dd><dt>Troopod evidence</dt><dd>FableRoom: 0% instalments and the guarantee under the basket button, part of a redesign that lifted add to cart by 36.7%.</dd></dl></div><div class="test"><div class="tn">TEST 04</div><h4>Answer “will it cook my food?” with Indian dishes</h4><p>A rail of dishes from Chef Magic&#x27;s own recipe list, such as pav bhaji, veg pulao, thakkali sadam and chemmeen curry, each with the blade and mode it uses, and one recipe count across the page.</p><dl><dt>Why</dt><dd>The page quotes 500+, 400+ and over 200 recipes. Its own FAQ is full of food questions: chole, rice, millet atta, ice.</dd><dt>Measure</dt><dd>Phone views reaching 20% of the page (16% today) and add to cart.</dd><dt>Troopod evidence</dt><dd>New for this category, so it runs as a 50/50 split before it ships.</dd></dl></div></div>
+      <div class="crotop-h" style="margin-top:30px">Four tests to run first on Chef Magic</div>
+      <div class="tests"><div class="test"><div class="tn">TEST 01</div><h4>Add a Book a free demo button next to Add to cart</h4><p>A full Book a free home demo button beside Add to cart, with a WhatsApp chat for questions. Each demo booked from a video ad is tracked as a conversion.</p><dl><dt>Why</dt><dd>146,115 video ad visits added to cart 9,702 times and placed no order. The launch video shared on WhatsApp turned 554 visits into 22 orders. Buyers of a ₹32,999 machine want to see it cook first.</dd><dt>Measure</dt><dd>Demo bookings from the five video campaigns, and orders within 30 days of a demo.</dd><dt>Past result</dt><dd>Mia by Tanishq: a product page redesign that added store appointments and pre-book won its A/B test, <span class="gn">+46.8%</span> conversion.</dd></dl></div><div class="test"><div class="tn">TEST 02</div><h4>Show the machine cooking in the first screen</h4><p>Replace the paused video with the 3D model and three short clips from Wonderchef&#x27;s own recipe videos: kneading atta, a bhuna and steaming momos. Keep the price on the same screen.</p><dl><dt>Why</dt><dd>79 of every 100 phone views never reach 10% of the page. The video in the first screen is the most tapped item on the page, and it does not play.</dd><dt>Measure</dt><dd>Share of phone views reaching 10% of the page (21% today) and phone add to cart (3.1%).</dd><dt>Past result</dt><dd>Bombay Shaving Company: many product page videos replaced with 3 to 4 use-case videos, conversion <span class="gn">+10.4%</span>.</dd></dl></div><div class="test"><div class="tn">TEST 03</div><h4>Show the monthly EMI and the seven appliances it replaces</h4><p>Under the price: the cooktop, mixer, chopper, stirrer, steamer, pot and kneader it replaces, the monthly EMI, and the 2-year doorstep warranty beside the Buy button instead of in the table at the bottom.</p><dl><dt>Why</dt><dd>Phones turn 0.4 of every 100 carts into orders, against 7.4 on desktop. Amazon shows the same product with No Cost EMI of ₹2,704 a month. This page shows no monthly amount.</dd><dt>Measure</dt><dd>Phone orders per 100 carts.</dd><dt>Past result</dt><dd>FableRoom: 0% instalments and the guarantee under the basket button, part of a redesign that lifted add to cart <span class="gn">+36.7%</span>.</dd></dl></div><div class="test"><div class="tn">TEST 04</div><h4>Add a row of Indian dishes it can cook</h4><p>Dishes from Chef Magic&#x27;s own recipe list, such as pav bhaji, veg pulao, thakkali sadam and chemmeen curry, each with the blade and mode it uses, and one recipe count across the page.</p><dl><dt>Why</dt><dd>The page gives three recipe counts: 500+, 400+ and over 200. Most FAQ questions are about food: chole, rice, millet atta, ice.</dd><dt>Measure</dt><dd>Phone views reaching 20% of the page (16% today) and add to cart.</dd><dt>Past result</dt><dd>New for this category, so it runs as a 50/50 split before it ships.</dd></dl></div></div>
       <div class="pdpwrap"><div class="pdphead"><div class="crobox-k">SEE THE FIX</div><div class="crobox-t">Chef Magic revamped product page</div><div class="crobox-d">The page rebuilt around these tests. Tap a number to step through the six changes one at a time.</div></div>
 <iframe id="pdp-embed" src="pdp/index.html" title="Chef Magic revamped product page sample" scrolling="no"></iframe></div>
-      <p class="note" style="margin-top:16px">GA4 web, 8 Sep to 6 Dec 2026; Clarity, last 90 days. Product views, carts and orders are GA4 item data. Sitewide, 0.725% of web sessions buy and the TrooCRO audit costs seven changes at an estimated &#8377;16 to 33 lakh a month, led by mobile checkout and this Chef Magic package (&#8377;4.6 to 9.8 lakh). Troopod evidence is from past client tests; results on Wonderchef will differ.</p>
+      <p class="note" style="margin-top:16px">GA4 web, 8 Sep to 6 Dec 2026; Clarity, last 90 days. Product views, carts and orders are GA4 item data. Sitewide, 0.725% of web sessions buy and the TrooCRO audit costs seven changes at an estimated &#8377;16 to 33 lakh a month, led by mobile checkout and this Chef Magic package (&#8377;4.6 to 9.8 lakh). Past results are from other Troopod clients. Results on Wonderchef will differ.</p>
     </div>
 
     <div class="longbox">
-      <div class="lrow"><div class="ln">01</div><div class="lbody"><div class="tag">CLARITY</div><h4>The first phone screen shows four bars and chat bubbles, not the price</h4><p>On a phone, Chef Magic opens with a sale countdown, a deal strip, the header and a delivery bar. Chat bubbles cover the product and the top edge of the floating Buy Now, and the price sits below the first screen. About 79% of phone views never reach 10% of the page, and phones add to cart at 3.1% against 6.0% on desktop.</p><p class="fix"><b>Fix:</b> Price, MRP and EMI per month in the first screen, one bar instead of four, and the chat closed until the buyer opens it.</p></div></div>
-      <div class="lrow"><div class="ln">02</div><div class="lbody"><div class="tag">TRUST</div><h4>No rating, no EMI amount, and the 2-year doorstep warranty sits in a table</h4><p>The page shows no star rating or review count for Chef Magic; the only 5.0 on it belongs to a spare-part tile. A ₹32,999 product carries no EMI amount. The 2-year doorstep warranty and the in-person home demo appear only inside a comparison table far down the page. On Amazon, the same robot shows 4.1 from 236 ratings and No Cost EMI of ₹2,704 a month.</p><p class="fix"><b>Fix:</b> Rating, EMI per month, the 2-year doorstep warranty and the free home demo as one proof row right under the price.</p></div></div>
-      <div class="lrow"><div class="ln">03</div><div class="lbody"><div class="tag">FUNNEL</div><h4>Film viewers land on a buy page with no way to see the robot first</h4><p>About 204,000 of 284,260 Chef Magic landing sessions in 90 days came from six YouTube and Demand Gen campaigns, five of them brand film, with no attributed purchase. A live Meta ad sells recipes and a smarter machine and its Learn More opens the same buy page. A demo page exists, but the PDP offers it as a small text link next to the sale line.</p><p class="fix"><b>Fix:</b> A film-to-demo path: the PDP continues the film, then Book a free home demo as a full button beside Add to cart.</p></div></div>
+      <div class="lrow"><div class="ln">01</div><div class="lbody"><div class="tag">FIRST SCREEN</div><h4>The price is not in the first phone screen</h4><p>On a phone, the page opens with four bars: a sale countdown, a deal strip, the header and a delivery bar. Two chat bubbles cover the product and part of the Buy Now button. The price is below the first screen. 79% of phone views never reach 10% of the page, and phones add to cart at 3.1% against 6.0% on desktop.</p><p class="fix"><b>Fix:</b> Show the price, MRP and monthly EMI in the first screen, keep one bar instead of four, and keep the chat closed until the buyer opens it.</p></div></div>
+      <div class="lrow"><div class="ln">02</div><div class="lbody"><div class="tag">TRUST</div><h4>No rating or EMI near the price, and the 2-year warranty is hidden in a table</h4><p>The page shows no star rating or review count for Chef Magic. The only 5.0 rating on it belongs to a spare part. There is no monthly EMI amount for a ₹32,999 product. The 2-year doorstep warranty and the free home demo appear only in a comparison table far down the page. On Amazon, the same product shows 4.1 stars from 236 ratings and No Cost EMI of ₹2,704 a month.</p><p class="fix"><b>Fix:</b> Show the rating, monthly EMI, 2-year doorstep warranty and free home demo in one row under the price.</p></div></div>
+      <div class="lrow"><div class="ln">03</div><div class="lbody"><div class="tag">VIDEO AD TRAFFIC</div><h4>Video ad visitors have no clear way to book a demo</h4><p>In 90 days, about 204,000 of 284,260 visits that landed on Chef Magic came from six YouTube and Demand Gen campaigns, five of them video ads. None of these visits led to a recorded purchase. A live Meta ad also sends people to the same page. A demo booking page exists, but the product page shows it only as a small text link.</p><p class="fix"><b>Fix:</b> Add Book a free home demo as a full button beside Add to cart, and let the page continue from the video ad.</p></div></div>
     </div>
 
     <details>
-      <summary>See the remaining barriers found on this PDP</summary>
+      <summary>See the other issues found on this page</summary>
       <div class="det-body">
         <div class="mini">
       <div class="m">
-        <div class="tag">CLAIMS</div>
-        <h4>Three recipe counts on one page: 500+, 400+ and over 200</h4>
-        <p>The title promises 500+ recipes by Chef Sanjeev Kapoor. The feature block says 400+ exclusive recipes and Over 400 pre-loaded recipes. The description and the FAQ say over 200 pre-loaded recipes. The same page also says the jar serves 6 to 8 in the table and a family of 4 in the FAQ.</p><p class="fix"><b>Fix:</b> One recipe count and one serving size, the same in the title, copy, FAQ and the data Google reads.</p>
+        <div class="tag">PRODUCT CLAIMS</div>
+        <h4>The page gives three different recipe counts</h4>
+        <p>The title says 500+ recipes by Chef Sanjeev Kapoor. The feature block says 400+. The description and the FAQ say over 200. The page also gives two serving sizes: 6 to 8 people in the table and a family of 4 in the FAQ.</p><p class="fix"><b>Fix:</b> Use one recipe count and one serving size everywhere: title, description, FAQ and the data sent to Google.</p>
       </div><div class="m">
-        <div class="tag">TRUST</div>
-        <h4>The same Verified Buyer review appears on three different products</h4>
-        <p>Excellent product! Very happy with the purchase. by Verified Buyer sits in the review data of the Venice 3L cooker, the Evita 6.5L and the Roma 4.5L air fryers. On the Nutri-blend pages, 13 to 15 of the 15 loaded reviews share one date, 17 March 2026, and carry no verified badge.</p><p class="fix"><b>Fix:</b> Turn on the verified-buyer badge, show each review&#x27;s own date, and drop the template review from the product data.</p>
+        <div class="tag">REVIEWS</div>
+        <h4>One review is copied across three products</h4>
+        <p>The review Excellent product! Very happy with the purchase. by Verified Buyer appears in the review data of the Venice 3L cooker and the Evita 6.5L and Roma 4.5L air fryers. On the Nutri-blend pages, 13 to 15 of the 15 reviews shown have the same date, 17 March 2026, and no verified badge.</p><p class="fix"><b>Fix:</b> Turn on the verified buyer badge, show the real date of each review, and remove the copied review from the product data.</p>
       </div><div class="m">
-        <div class="tag">RISK</div>
-        <h4>Google is told a free 10 day return the policy does not offer</h4>
-        <p>The Venice 3L markup declares a free return within 10 days and 4.5 stars from 20 ratings. The page shows 4.6 from 216, and the return policy says no cash refund once purchased, with replacement only for manufacturing defects. A shopper who trusted the Google result meets a different rule after paying.</p><p class="fix"><b>Fix:</b> One return line beside Buy that matches the policy, and markup that says the same.</p>
+        <div class="tag">RETURNS</div>
+        <h4>Google shows a free return that the policy does not allow</h4>
+        <p>The data sent to Google for the Venice 3L says free returns within 10 days and 4.5 stars from 20 ratings. The page shows 4.6 from 216. The return policy says no cash refund after purchase, only replacement for manufacturing defects. A shopper who relied on Google finds a different rule after paying.</p><p class="fix"><b>Fix:</b> Show one return line beside the Buy button that matches the policy, and send Google the same rule.</p>
       </div>
         </div>
       </div>
@@ -630,9 +659,9 @@ p.fix b{color:var(--green)}
       <div class="prob-tag">PROBLEM 02 &nbsp;&middot;&nbsp; PRODUCT EXPERIENCE</div>
       <a class="pill" href="#sol-troo3d">Solved by Troo3D &rarr;</a>
     </div>
-    <h3>A &#8377;32,999 robot with 15 parts in the box, judged from flat photos</h3>
-    <p>Chef Magic is bought unseen by people who met it in a film. The gallery has 15 images, most of them infographics and a comparison table. None lets the buyer turn the machine, see how the jar, lid and steamer stack, check which of the 15 parts in the box does what, or judge whether a 46 cm tall robot fits under their kitchen cabinets.</p>
-    <p>Those are the questions behind a &#8377;32,999 hesitation, and the page currently answers them with a home demo that has to be booked first. Roti Magic 2.0, at &#8377;79,999, runs on one image.</p>
+    <h3>Chef Magic cannot be judged from photos alone</h3>
+    <p>Most Chef Magic shoppers first see it in a video ad and then decide from the product photos. The page has 15 images, mostly infographics and a comparison table. None of them lets the buyer turn the machine, see how the jar, lid and steamer fit together, see what each of the 15 parts in the box does, or check whether a 46 cm tall machine fits under their kitchen cabinets.</p>
+    <p>Today the only answer is a home demo that has to be booked first. Roti Magic 2.0, at &#8377;79,999, has a single product image.</p>
   </div>
 
   <!-- P2 PERFORMANCE -->
@@ -641,29 +670,29 @@ p.fix b{color:var(--green)}
       <div class="prob-tag">PROBLEM 03 &nbsp;&middot;&nbsp; SITE SPEED</div>
       <a class="pill" href="#sol-trooperformance">Solved by TrooPerformance &rarr;</a>
     </div>
-    <h3>Real Chrome users fail Google&#x27;s speed test on the home page, the bestseller and the top collection</h3>
-    <p>Google&#x27;s real-user data for the last 28 days, mobile, marks Core Web Vitals as failed on the home page, the Venice 3L bestseller (1,162 orders in 90 days) and the air fryer collection, the top collection landing page. This is the data Google uses in ranking.</p>
-    <p>The slowest number is tap response: 342ms on the home page and 316ms on Venice, against Google&#x27;s 200ms line. A script error appears in 27% of Clarity sessions, and a speed app script named increase-pagespeed-min.js loads on every page and itself blocks rendering for up to 0.8s.</p>
+    <h3>The home page, bestseller and top collection fail Google&#x27;s speed test</h3>
+    <p>Google&#x27;s data from real mobile users over the last 28 days shows a fail on the home page, the Venice 3L bestseller (1,162 orders in 90 days) and the air fryer collection, the most visited collection. Google uses this data in its rankings.</p>
+    <p>The worst result is tap response: 342ms on the home page and 316ms on Venice, against Google&#x27;s limit of 200ms. A script error appears in 27% of Clarity sessions. A speed app script, increase-pagespeed-min.js, loads on every page and itself delays the page by up to 0.8s.</p>
 
-    <div class="figs c2"><figure><img src="img/psi_home.jpg" alt="Home page: Core Web Vitals failed, LCP 3.8s, INP 342ms"><figcaption>Home page: Core Web Vitals failed, LCP 3.8s, INP 342ms</figcaption></figure><figure><img src="img/psi_pdp.jpg" alt="Venice 3L bestseller: failed, LCP 3.4s, INP 316ms"><figcaption>Venice 3L bestseller: failed, LCP 3.4s, INP 316ms</figcaption></figure></div>
+    <div class="okbox"><div class="tag">WHAT IS WORKING</div><ul class="kv"><li><b>Lab scores:</b> Wonderchef has the best Google lab scores of the four brands: 71, 75 and 75 on phones.</li><li><b>Search basics:</b> the data sent to Google is valid, and Google lists Wonderchef for 8 of 10 buying searches.</li></ul></div><div class="figs c2"><figure><img src="img/psi_home.jpg" alt="Home page: Core Web Vitals failed, LCP 3.8s, INP 342ms"><figcaption>Home page: Core Web Vitals failed, LCP 3.8s, INP 342ms</figcaption></figure><figure><img src="img/psi_pdp.jpg" alt="Venice 3L bestseller: failed, LCP 3.4s, INP 316ms"><figcaption>Venice 3L bestseller: failed, LCP 3.4s, INP 316ms</figcaption></figure></div>
     <div class="speed">
       <div class="sp">
         <div class="lbl">HOME PAGE</div>
-        <div class="score"><b>71</b><i>/100</i><u class="dn">&#8600;</u></div>
+        <div class="score"><b>71</b><i>/100</i></div>
         <div class="mrow"><span>LCP</span><em class="r">5.6s</em></div>
         <div class="mrow"><span>Tap response (INP)</span><em class="r">342ms</em></div>
         <div class="mrow"><span>Layout shift (CLS)</span><em class="r">0.17</em></div>
       </div>
       <div class="sp">
-        <div class="lbl">VENICE 3L, BESTSELLER (PDP)</div>
-        <div class="score"><b>75</b><i>/100</i><u class="dn">&#8600;</u></div>
+        <div class="lbl">VENICE 3L, BESTSELLER (PRODUCT PAGE)</div>
+        <div class="score"><b>75</b><i>/100</i></div>
         <div class="mrow"><span>LCP</span><em class="r">12.5s</em></div>
         <div class="mrow"><span>Tap response (INP)</span><em class="r">316ms</em></div>
         <div class="mrow"><span>Layout shift (CLS)</span><em class="r">0.17</em></div>
       </div>
       <div class="sp">
-        <div class="lbl">AIR FRYER COLLECTION (PLP)</div>
-        <div class="score"><b>75</b><i>/100</i><u class="dn">&#8600;</u></div>
+        <div class="lbl">AIR FRYER COLLECTION</div>
+        <div class="score"><b>75</b><i>/100</i></div>
         <div class="mrow"><span>LCP</span><em class="r">6.4s</em></div>
         <div class="mrow"><span>Tap response (INP)</span><em class="r">273ms</em></div>
         <div class="mrow"><span>Layout shift (CLS)</span><em class="r">0.17</em></div>
@@ -673,8 +702,8 @@ p.fix b{color:var(--green)}
 
     
     <div class="barrier">
-      <div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; AGAINST COMPETITORS</div>
-      <h4>Wonderchef has the best lab score of four brands, and is the only one failing real buyers on all three pages</h4>
+      <div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; COMPARED WITH COMPETITORS</div>
+      <h4>Best lab score of the four brands, but the only one failing real users on all three pages</h4>
       <ul class="kv"><li><b>Wonderchef:</b> 0 of 3 pages pass Google&#x27;s real-user test; lab scores 71, 75 and 75.</li><li><b>Agaro:</b> 1 of 3 pass. Its home page takes 1,097ms to respond to a tap, and its product page loads up to 157 MB in the lab.</li><li><b>Borosil:</b> 1 of 3 pass. Home page tap response 252ms and layout shift 0.20; lab scores 54, 49 and 52.</li><li><b>Prestige:</b> 1 of 3 pass. Its store blocks Google&#x27;s lab test, so only real-user data counts: product page LCP 3.0s and layout shift 0.24.</li></ul>
     </div>
 
@@ -685,30 +714,30 @@ p.fix b{color:var(--green)}
         <table class="tbl" style="margin-top:14px">
           <thead><tr><th>Page</th><th>Perf</th><th>LCP</th><th>Tap response (INP)</th><th>Blocking Time</th><th>FCP</th><th>Speed Index</th><th>Layout shift (CLS)</th><th>Server response</th></tr></thead>
           <tbody>
-            <tr><td>Home page</td><td class="">71/100</td><td class="r">5.6s</td><td class="r">342ms</td><td class="">66ms</td><td class="r">2.1s</td><td class="">2.7s</td><td class="r">0.17</td><td class="">0.8s</td></tr>
-            <tr><td>Venice 3L, bestseller (PDP)</td><td class="">75/100</td><td class="r">12.5s</td><td class="r">316ms</td><td class="">0ms</td><td class="r">2.2s</td><td class="">2.8s</td><td class="r">0.17</td><td class="">0.6s</td></tr>
-            <tr><td>Air fryer collection (PLP)</td><td class="">75/100</td><td class="r">6.4s</td><td class="r">273ms</td><td class="">3ms</td><td class="r">2.0s</td><td class="">2.4s</td><td class="r">0.17</td><td class="">0.8s</td></tr>
+            <tr><td>Home page</td><td class="mt">71/100</td><td class="r">5.6s</td><td class="r">342ms</td><td class="mt">66ms</td><td class="r">2.1s</td><td class="mt">2.7s</td><td class="r">0.17</td><td class="mt">0.8s</td></tr>
+            <tr><td>Venice 3L, bestseller (product page)</td><td class="mt">75/100</td><td class="r">12.5s</td><td class="r">316ms</td><td class="mt">0ms</td><td class="r">2.2s</td><td class="mt">2.8s</td><td class="r">0.17</td><td class="mt">0.6s</td></tr>
+            <tr><td>Air fryer collection</td><td class="mt">75/100</td><td class="r">6.4s</td><td class="r">273ms</td><td class="mt">3ms</td><td class="r">2.0s</td><td class="mt">2.4s</td><td class="r">0.17</td><td class="mt">0.8s</td></tr>
           </tbody>
         </table>
         <table class="tbl" style="margin-top:22px">
           <thead><tr><th>Page</th><th>Perf</th><th>Page weight</th><th>Main thread</th><th>Unused JS</th><th>Render blocking</th></tr></thead>
           <tbody>
-            <tr><td>Home page</td><td class="">71/100</td><td>1,538 KiB</td><td>7.4s</td><td>not flagged</td><td>750ms</td></tr>
-            <tr><td>Venice 3L, bestseller (PDP)</td><td class="">75/100</td><td>2,420 KiB</td><td>5.2s</td><td>not flagged</td><td>750ms</td></tr>
-            <tr><td>Air fryer collection (PLP)</td><td class="">75/100</td><td>1,878 KiB</td><td>8.3s</td><td>not flagged</td><td>750ms</td></tr>
+            <tr><td>Home page</td><td class="mt">71/100</td><td>1,538 KiB</td><td>7.4s</td><td>not flagged</td><td>750ms</td></tr>
+            <tr><td>Venice 3L, bestseller (product page)</td><td class="mt">75/100</td><td>2,420 KiB</td><td>5.2s</td><td>not flagged</td><td>750ms</td></tr>
+            <tr><td>Air fryer collection</td><td class="mt">75/100</td><td>1,878 KiB</td><td>8.3s</td><td>not flagged</td><td>750ms</td></tr>
           </tbody>
         </table>
         <p class="note" style="margin-top:22px">Real user data, last 28 days, mobile. Core Web Vitals assessment is Failed on all three. INP should be under 200ms, LCP under 2.5s, layout shift under 0.1.</p>
         <table class="tbl" style="margin-top:14px">
           <thead><tr><th>Page</th><th>Assessment</th><th>LCP</th><th>INP</th><th>CLS</th><th>TTFB</th></tr></thead>
           <tbody>
-            <tr><td>Home page</td><td class="r">Failed</td><td>3.8s</td><td class="">342ms</td><td>0.09</td><td>0.8s</td></tr>
-            <tr><td>Venice 3L, bestseller (PDP)</td><td class="r">Failed</td><td>3.4s</td><td class="">316ms</td><td>0.09</td><td>0.6s</td></tr>
-            <tr><td>Air fryer collection (PLP)</td><td class="r">Failed</td><td>2.1s</td><td class="">273ms</td><td>0.09</td><td>0.8s</td></tr>
+            <tr><td>Home page</td><td class="r">Failed</td><td>3.8s</td><td class="mt">342ms</td><td>0.09</td><td>0.8s</td></tr>
+            <tr><td>Venice 3L, bestseller (product page)</td><td class="r">Failed</td><td>3.4s</td><td class="mt">316ms</td><td>0.09</td><td>0.6s</td></tr>
+            <tr><td>Air fryer collection</td><td class="r">Failed</td><td>2.1s</td><td class="mt">273ms</td><td>0.09</td><td>0.8s</td></tr>
           </tbody>
         </table>
         <p class="note" style="margin-top:22px">Named sources of weight and delay: the Flash Speed app script (increase-pagespeed-min.js), render-blocking on every page; the chat widget, which also covers the product on phones; and the stack of four top bars, which moves the page as it loads (lab layout shift 0.17). Raw Lighthouse JSON for all 36 runs is in the proof pack.</p>
-        <p class="note" style="margin-top:22px">Full reports: <a href="https://pagespeed.web.dev/analysis/https-www-wonderchef-com/gskjnl9pvisnxv7fkt3ftl?form_factor=mobile" target="_blank" rel="noopener">Home</a> &middot; <a href="https://pagespeed.web.dev/analysis/https-www-wonderchef-com-products-venice-stainless-steel-pressure-cooker-3l-outer-lid-triply-bottom-safe-cooking-compatible-with-gas-stove-induction-ceramic-and-electric-stoves-isi-certified-5-year-warranty/yndvmb6meylitljjrv99xf?form_factor=mobile" target="_blank" rel="noopener">Venice 3L PDP</a> &middot; <a href="https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.wonderchef.com%2Fcollections%2Fair-fryer&amp;form_factor=mobile" target="_blank" rel="noopener">Air fryer collection (API runs, JSON in the proof pack)</a>. Detailed PDF reports to follow separately.</p>
+        <p class="note" style="margin-top:22px">Full reports: <a href="https://pagespeed.web.dev/analysis/https-www-wonderchef-com/gskjnl9pvisnxv7fkt3ftl?form_factor=mobile" target="_blank" rel="noopener">Home</a> &middot; <a href="https://pagespeed.web.dev/analysis/https-www-wonderchef-com-products-venice-stainless-steel-pressure-cooker-3l-outer-lid-triply-bottom-safe-cooking-compatible-with-gas-stove-induction-ceramic-and-electric-stoves-isi-certified-5-year-warranty/yndvmb6meylitljjrv99xf?form_factor=mobile" target="_blank" rel="noopener">Venice 3L product page</a> &middot; <a href="https://pagespeed.web.dev/report?url=https%3A%2F%2Fwww.wonderchef.com%2Fcollections%2Fair-fryer&amp;form_factor=mobile" target="_blank" rel="noopener">Air fryer collection (API runs, JSON in the proof pack)</a>. Detailed PDF reports to follow separately.</p>
       </div>
     </details>
   </div>
@@ -719,18 +748,19 @@ p.fix b{color:var(--green)}
       <div class="prob-tag">PROBLEM 04 &nbsp;&middot;&nbsp; SEARCH AND AI VISIBILITY</div>
       <a class="pill" href="#sol-trooperformance">Solved by TrooPerformance &rarr;</a>
     </div>
-    <h3>Google finds Wonderchef. AI shopping answers skip it by category.</h3>
-    <p>Wonderchef is in Google India's first two pages for 8 of 10 buying searches we ran, ahead of Prestige (6), Agaro (2) and Borosil (1), and #3 for roti maker machine and kitchen robot india. The gaps sit where shoppers now ask: in AI answers, and in the product data that feeds them.</p>
-    <div class="barrier"><div class="tag">HIGHEST PRIORITY &nbsp;&middot;&nbsp; AI ANSWERS</div><h4>ChatGPT names Agaro, not Wonderchef, among the best air fryer brands</h4><ul class="kv"><li><b>Air fryers:</b> the top 5 were Philips, Havells, Instant Pot, Agaro and Inalsa. Air fryer is Wonderchef&#x27;s most searched term on its own site, 9,083 searches in 90 days.</li><li><b>Mixer grinders:</b> Sujata, Preethi, Bosch, Philips and Bajaj. No Wonderchef, on its second most searched term.</li><li><b>The brand itself is known:</b> asked for kitchen appliance and cookware brands, ChatGPT put Prestige first and Wonderchef second. The categories are what is missing.</li></ul></div>
+    <h3>Wonderchef ranks well on Google but is missing from AI answers</h3>
+    <p>Wonderchef appears in Google India's first two pages for 8 of the 10 buying searches we ran. The gaps are in AI answers such as ChatGPT, and in the product data that Google and AI tools read.</p>
+    <div class="okbox"><div class="tag">WHAT IS WORKING</div><ul class="kv"><li><b>Google rankings:</b> 8 of 10 searches, ahead of Prestige (6), Agaro (2) and Borosil (1).</li><li><b>Top results:</b> #3 for roti maker machine and for kitchen robot india.</li><li><b>Brand recall:</b> ChatGPT names Wonderchef #2 among kitchen appliance brands overall.</li></ul></div>
+    <div class="barrier"><div class="tag">HIGHEST PRIORITY &nbsp;&middot;&nbsp; AI ANSWERS</div><h4>ChatGPT does not list Wonderchef for air fryers or mixer grinders</h4><ul class="kv"><li><b>Air fryers:</b> the top 5 are Philips, Havells, Instant Pot, Agaro and Inalsa. Air fryer is the most searched term on Wonderchef&#x27;s own site, with 9,083 searches in 90 days.</li><li><b>Mixer grinders:</b> the top 5 are Sujata, Preethi, Bosch, Philips and Bajaj. This is the second most searched term on Wonderchef&#x27;s site.</li><li><b>The brand is known:</b> for kitchen appliance and cookware brands overall, ChatGPT lists Prestige first and Wonderchef second. Only the category answers leave it out.</li></ul></div>
     <div class="figs c2"><figure><img src="img/ai_chatgpt_airfryer.jpg" alt="ChatGPT, temporary chat, 8 Dec 2026: best air fryer brands in India"><figcaption>ChatGPT, temporary chat, 8 Dec 2026: best air fryer brands in India</figcaption></figure><figure><img src="img/ai_chatgpt_brands.jpg" alt="Asked for kitchen brands overall, Wonderchef is #2"><figcaption>Asked for kitchen brands overall, Wonderchef is #2</figcaption></figure></div>
-    <div class="barrier"><div class="tag">HIGHEST PRIORITY &nbsp;&middot;&nbsp; PRODUCT DATA</div><h4>The two biggest earners send Google no product data</h4><p>Chef Magic and Roti Magic 2.0 carry no Product or Offer markup, only website and FAQ blocks, so search and AI cannot lift their price, stock or rating. The air fryer collection marks 15 of 28 listed products out of stock and repeats its FAQ block twice.</p></div>
-    <div class="barrier"><div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; TRUST IN THE DATA</div><h4>Google is told a different rating, a return rule the policy does not offer, and a canned review</h4><ul class="kv"><li><b>Rating:</b> the Venice 3L page shows 4.6 from 216 ratings; its markup tells Google 4.5 from 20.</li><li><b>Returns:</b> the markup declares a free 10 day return; the return policy says no cash refund once purchased, replacement for defects.</li><li><b>Review:</b> the same Verified Buyer review, Excellent product! Very happy with the purchase., sits in the data of Venice, Evita 6.5L and Roma 4.5L.</li><li><b>Copy:</b> the pressure cooker&#x27;s description promises a clean and safe grinding experience.</li></ul></div>
-    <div class="barrier"><div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; INDEX AND AI FILES</div><h4>937 collections in the sitemap, including test and employee pages</h4><ul class="kv"><li><b>Junk pages indexed:</b> /collections/test, /employee, /google-feed, /dth and /gifts-under-5001-copy are live, indexable and self-canonical, with 11 cross-sell lists and old campaigns like holi-2022.</li><li><b>AI files are defaults:</b> robots.txt names no AI crawler and llms.txt is Shopify&#x27;s generic file. Agaro publishes its own brand llms.txt.</li><li><b>Missing searches:</b> Wonderchef is not in Google&#x27;s first two pages for pressure cooker 3 litre, the category of its top selling unit, or personal blender, the Nutri-blend category.</li></ul></div>
+    <div class="barrier"><div class="tag">HIGHEST PRIORITY &nbsp;&middot;&nbsp; PRODUCT DATA</div><h4>Chef Magic and Roti Magic 2.0 send no product data to Google</h4><p>Neither page has product or price data for Google, only website and FAQ blocks. Google and AI tools therefore cannot read their price, stock or rating. The air fryer collection also marks 15 of its 28 products as out of stock and repeats its FAQ block twice.</p></div>
+    <div class="barrier"><div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; WRONG DATA</div><h4>Google is shown a wrong rating, a wrong return rule and a copied review</h4><ul class="kv"><li><b>Rating:</b> the Venice 3L page shows 4.6 from 216 ratings. The data sent to Google says 4.5 from 20.</li><li><b>Returns:</b> the data sent to Google says free returns within 10 days. The return policy says no cash refund after purchase, only replacement for defects.</li><li><b>Review:</b> the same Verified Buyer review, Excellent product! Very happy with the purchase., appears in the data of Venice, Evita 6.5L and Roma 4.5L.</li><li><b>Wrong text:</b> the pressure cooker description promises a clean and safe grinding experience.</li></ul></div>
+    <div class="barrier"><div class="tag">HIGH PRIORITY &nbsp;&middot;&nbsp; SITEMAP</div><h4>Test and employee pages are listed for Google to index</h4><ul class="kv"><li><b>Unwanted pages:</b> the sitemap lists 937 collections. /collections/test, /employee, /google-feed, /dth and /gifts-under-5001-copy are live and open to Google, along with 11 cross-sell lists and old campaigns such as holi-2022.</li><li><b>AI files:</b> robots.txt does not mention AI crawlers, and llms.txt is the default Shopify file. Agaro has written its own.</li><li><b>Missing searches:</b> Wonderchef is not in Google&#x27;s first two pages for pressure cooker 3 litre, the category of its top seller, or for personal blender, the Nutri-blend category.</li></ul></div>
     <details>
       <summary>See the Google rankings for all 10 searches</summary>
       <div class="det-body">
         <p class="note" style="margin-top:0">Google India, 8 Dec 2026, personalisation off, organic position in the first two result pages. Prestige's non stick result is Judge by Prestige.</p>
-        <table class="tbl" style="margin-top:14px"><thead><tr><th>Google India search</th><th>Wonderchef</th><th>Agaro</th><th>Prestige</th><th>Borosil</th></tr></thead><tbody><tr><td>air fryer online</td><td>#14</td><td>&middot;</td><td>&middot;</td><td>&middot;</td></tr><tr><td>best air fryer in india</td><td>#8</td><td>&middot;</td><td>#18</td><td>&middot;</td></tr><tr><td>mixer grinder</td><td>#5</td><td>&middot;</td><td>#7</td><td>&middot;</td></tr><tr><td>personal blender</td><td class="r">not in first 2 pages</td><td>#16</td><td>&middot;</td><td>&middot;</td></tr><tr><td>pressure cooker 3 litre</td><td class="r">not in first 2 pages</td><td>&middot;</td><td>#4</td><td>&middot;</td></tr><tr><td>induction cooktop</td><td>#16</td><td>&middot;</td><td>#8</td><td>&middot;</td></tr><tr><td>coffee machine for home</td><td>#4</td><td>#14</td><td>&middot;</td><td>&middot;</td></tr><tr><td>roti maker machine</td><td>#3</td><td>&middot;</td><td>#13</td><td>&middot;</td></tr><tr><td>non stick cookware set</td><td>#6</td><td>&middot;</td><td>#5</td><td>#4</td></tr><tr><td>kitchen robot india</td><td>#3</td><td>&middot;</td><td>&middot;</td><td>&middot;</td></tr></tbody></table>
+        <table class="tbl" style="margin-top:14px"><thead><tr><th>Google India search</th><th>Wonderchef</th><th>Agaro</th><th>Prestige</th><th>Borosil</th></tr></thead><tbody><tr><td>air fryer online</td><td class="mt"><b>#14</b></td><td class="mt">&middot;</td><td class="mt">&middot;</td><td class="mt">&middot;</td></tr><tr><td>best air fryer in india</td><td class="g"><b>#8</b></td><td class="mt">&middot;</td><td class="mt">#18</td><td class="mt">&middot;</td></tr><tr><td>mixer grinder</td><td class="g"><b>#5</b></td><td class="mt">&middot;</td><td class="mt">#7</td><td class="mt">&middot;</td></tr><tr><td>personal blender</td><td class="r">not in first 2 pages</td><td class="mt">#16</td><td class="mt">&middot;</td><td class="mt">&middot;</td></tr><tr><td>pressure cooker 3 litre</td><td class="r">not in first 2 pages</td><td class="mt">&middot;</td><td class="mt">#4</td><td class="mt">&middot;</td></tr><tr><td>induction cooktop</td><td class="mt"><b>#16</b></td><td class="mt">&middot;</td><td class="mt">#8</td><td class="mt">&middot;</td></tr><tr><td>coffee machine for home</td><td class="g"><b>#4</b></td><td class="mt">#14</td><td class="mt">&middot;</td><td class="mt">&middot;</td></tr><tr><td>roti maker machine</td><td class="g"><b>#3</b></td><td class="mt">&middot;</td><td class="mt">#13</td><td class="mt">&middot;</td></tr><tr><td>non stick cookware set</td><td class="g"><b>#6</b></td><td class="mt">&middot;</td><td class="mt">#5</td><td class="mt">#4</td></tr><tr><td>kitchen robot india</td><td class="g"><b>#3</b></td><td class="mt">&middot;</td><td class="mt">&middot;</td><td class="mt">&middot;</td></tr></tbody></table>
       </div>
     </details>
   </div>
@@ -741,24 +771,24 @@ p.fix b{color:var(--green)}
       <div class="prob-tag">PROBLEM 05 &nbsp;&middot;&nbsp; AD LANDING EXPERIENCE</div>
       <a class="pill" href="#sol-troolaunch">Solved by TrooLaunch &rarr;</a>
     </div>
-    <h3>About 170 live Meta ads, and the summer sale is still running in December</h3>
-    <p>The Wonderchef page runs about 170 active Meta ads in India, and Google&#x27;s Ads Transparency Center lists about 800 pointing to wonderchef.com. They land on collections, the home page and the Chef Magic buy page. Prestige sends its ads to specific product pages; Borosil does too.</p>
-    <p>On the air fryer collection the whole first phone screen is a banner, and the first product and price start 1.7 screens down, after a size picker. Chef Magic&#x27;s film ads open a buy page with no demo path (Problem 01).</p>
+    <h3>Ads promise one offer and the page shows another</h3>
+    <p>Wonderchef runs about 170 active Meta ads in India, and Google&#x27;s Ads Transparency Center lists about 800 ads pointing to wonderchef.com. They open collections, the home page and the Chef Magic product page. Prestige and Borosil send their ads to specific product pages.</p>
+    <p>On the air fryer collection, the first phone screen is a banner, and the first product and price appear 1.7 screens down, after a size picker. Chef Magic&#x27;s video ads open a product page with no demo button (Problem 01).</p>
 
     <div class="figs c2"><figure><img src="img/ads_meta_wc.jpg" alt="Live Meta ad, running since 21 Jul 2026: 10% OFF in the Summer Sale"><figcaption>Live Meta ad, running since 21 Jul 2026: 10% OFF in the Summer Sale</figcaption></figure><figure><img src="img/ads_wc_landing.jpg" alt="Where it lands: Pay Day 15% off above ₹7,499, first price 1.7 screens down"><figcaption>Where it lands: Pay Day 15% off above ₹7,499, first price 1.7 screens down</figcaption></figure></div>
     <div class="barrier">
       <div class="tag">HIGHEST PRIORITY &nbsp;&middot;&nbsp; LIVE IN ADS</div>
-      <h4>The ad says 10% off in the Summer Sale, the page says 15% off above ₹7,499</h4>
-      <p>A Meta ad running since 21 July 2026 and still active on 8 December sells one thing: 10% OFF during the Summer Sale. Its click opens /collections/air-fryer, which shows a Pay Day Deal of 15% off above ₹7,499. Summer and 10% off appear nowhere on the page.</p>
+      <h4>The ad promises 10% off; the page shows 15% off above ₹7,499</h4>
+      <p>A Meta ad running since 21 July 2026, and still live on 8 December, offers 10% OFF in the Summer Sale. It opens /collections/air-fryer, which shows a Pay Day Deal of 15% off above ₹7,499. The page does not mention the Summer Sale or 10% off.</p>
     </div>
   </div>
 
 
   <div class="prob" id="bench">
     <div class="prob-top"><div class="prob-tag">BENCHMARK &nbsp;&middot;&nbsp; AGARO, PRESTIGE, BOROSIL</div></div>
-    <h3>On the website, Wonderchef ranks 2nd of 4</h3>
-    <p>Home page, bestselling product page and air fryer collection, checked the same way for Agaro (Royal Stand Mixer), Prestige (Svachh pressure cooker) and Borosil (Quick Multi Kettle). The chip is the rank among the four. Wonderchef leads on Google rankings and lab speed, and trails on real-user speed and where its ads land.</p>
-    <div class="det-body" style="padding:0;margin-top:18px;overflow-x:auto"><table class="tbl bench"><thead><tr><th>What we compared</th><th>How we measured it</th><th>Wonderchef</th><th>Agaro</th><th>Prestige</th><th>Borosil</th></tr></thead><tbody><tr><td><b>Phone speed score</b></td><td>PageSpeed lab, worst of 3: home, product, collection</td><td class=wcc>71, 75, 75<br><span class="rk b">#1</span></td><td>55, 41, 63<br><span class="rk">#2</span></td><td>Blocks Google&#x27;s lab test<br><span class="rk">n/a</span></td><td>54, 49, 52<br><span class="rk">#3</span></td></tr><tr><td><b>Speed for real shoppers</b></td><td>Google&#x27;s real-user test, 3 pages</td><td class=wcc>0 of 3 pass<br><span class="rk">#4</span></td><td>1 of 3<br><span class="rk b">=1</span></td><td>1 of 3<br><span class="rk b">=1</span></td><td>1 of 3<br><span class="rk b">=1</span></td></tr><tr><td><b>Google rankings</b></td><td>First two pages for 10 buying searches</td><td class=wcc>8 of 10<br><span class="rk b">#1</span></td><td>2 of 10<br><span class="rk">#3</span></td><td>6 of 10<br><span class="rk">#2</span></td><td>1 of 10<br><span class="rk">#4</span></td></tr><tr><td><b>AI answers</b></td><td>ChatGPT top 5: air fryers, mixer grinders, kitchen brands</td><td class=wcc>1 of 3, #2 overall<br><span class="rk">#2</span></td><td>1 of 3, #4 air fryers<br><span class="rk">#3</span></td><td>1 of 3, #1 overall<br><span class="rk b">#1</span></td><td>0 of 3<br><span class="rk">#4</span></td></tr><tr><td><b>Search setup</b></td><td>Product markup, sitemap, AI files</td><td class=wcc>Valid, with errors<br><span class="rk">#2</span></td><td>Most complete<br><span class="rk b">#1</span></td><td>No rating or returns<br><span class="rk">#3</span></td><td>Broken block, 2 ratings<br><span class="rk">#4</span></td></tr><tr><td><b>Buying on the product page</b></td><td>Price, rating, cart, EMI, delivery on a phone</td><td class=wcc>EMI, pincode delivery; chat over product<br><span class="rk">#2</span></td><td>Spin-to-win popup on load<br><span class="rk">#3</span></td><td>0 reviews, no EMI<br><span class="rk">#4</span></td><td>Price, rating, cart in first screen<br><span class="rk b">#1</span></td></tr><tr><td><b>Where ads land</b></td><td>Meta ads and the pages they open</td><td class=wcc>Collections, stale offer<br><span class="rk">#3</span></td><td>No ads to its own site<br><span class="rk">#4</span></td><td>Product pages<br><span class="rk b">#1</span></td><td>Product pages<br><span class="rk">#2</span></td></tr><tr><td><b>Overall</b></td><td>Average of the ranks</td><td class=wcc>2nd</td><td>3rd</td><td>1st</td><td>4th</td></tr></tbody></table></div>
+    <h3>Wonderchef ranks 2nd of 4 against Agaro, Prestige and Borosil</h3>
+    <p>We checked the home page, the bestselling product page and the air fryer collection of each brand in the same way: Agaro (Royal Stand Mixer), Prestige (Svachh pressure cooker) and Borosil (Quick Multi Kettle). The chip under each result is the rank among the four. Wonderchef is first on Google rankings and lab speed, and last on real-user speed.</p>
+    <div class="det-body" style="padding:0;margin-top:18px;overflow-x:auto"><table class="tbl bench"><thead><tr><th>What we compared</th><th>How we measured it</th><th>Wonderchef</th><th>Agaro</th><th>Prestige</th><th>Borosil</th></tr></thead><tbody><tr><td><b>Phone speed score</b></td><td>PageSpeed lab, worst of 3: home, product, collection</td><td class=wcc>71, 75, 75<br><span class="rk g">#1</span></td><td>55, 41, 63<br><span class="rk m">#2</span></td><td>Blocks Google&#x27;s lab test<br><span class="rk m">n/a</span></td><td>54, 49, 52<br><span class="rk m">#3</span></td></tr><tr><td><b>Speed for real shoppers</b></td><td>Google&#x27;s real-user test, 3 pages</td><td class=wcc>0 of 3 pass<br><span class="rk r">#4</span></td><td>1 of 3<br><span class="rk g">=1</span></td><td>1 of 3<br><span class="rk g">=1</span></td><td>1 of 3<br><span class="rk g">=1</span></td></tr><tr><td><b>Google rankings</b></td><td>First two pages for 10 buying searches</td><td class=wcc>8 of 10<br><span class="rk g">#1</span></td><td>2 of 10<br><span class="rk m">#3</span></td><td>6 of 10<br><span class="rk m">#2</span></td><td>1 of 10<br><span class="rk r">#4</span></td></tr><tr><td><b>AI answers</b></td><td>ChatGPT top 5: air fryers, mixer grinders, kitchen brands</td><td class=wcc>1 of 3, #2 overall<br><span class="rk m">#2</span></td><td>1 of 3, #4 air fryers<br><span class="rk m">#3</span></td><td>1 of 3, #1 overall<br><span class="rk g">#1</span></td><td>0 of 3<br><span class="rk r">#4</span></td></tr><tr><td><b>Search setup</b></td><td>Product data, sitemap, AI files</td><td class=wcc>Valid, with errors<br><span class="rk m">#2</span></td><td>Most complete<br><span class="rk g">#1</span></td><td>No rating or returns<br><span class="rk m">#3</span></td><td>Broken block, 2 ratings<br><span class="rk r">#4</span></td></tr><tr><td><b>Buying on the product page</b></td><td>Price, rating, cart, EMI, delivery on a phone</td><td class=wcc>EMI, pincode delivery; chat over product<br><span class="rk m">#2</span></td><td>Spin-to-win popup on load<br><span class="rk m">#3</span></td><td>0 reviews, no EMI<br><span class="rk r">#4</span></td><td>Price, rating, cart in first screen<br><span class="rk g">#1</span></td></tr><tr><td><b>Where ads land</b></td><td>Meta ads and the pages they open</td><td class=wcc>Collections, stale offer<br><span class="rk m">#3</span></td><td>No ads to its own site<br><span class="rk r">#4</span></td><td>Product pages<br><span class="rk g">#1</span></td><td>Product pages<br><span class="rk m">#2</span></td></tr><tr><td><b>Overall</b></td><td>Average of the ranks</td><td class="wcc ov m"><b>2nd</b></td><td class="ov m"><b>3rd</b></td><td class="ov g"><b>1st</b></td><td class="ov r"><b>4th</b></td></tr></tbody></table></div>
     <p class="note" style="margin-top:14px">Prestige's store returns an error to Google's lab test, so its average uses six rows. AI answers vary by session; Google AI Mode was not captured because Google showed a robot check.</p>
     <div class="figs c2"><figure><img src="img/bench_borosil.jpg" alt="Borosil product page"><figcaption>Borosil: price, rating and Add to Cart in the first phone screen</figcaption></figure><figure><img src="img/bench_agaro.jpg" alt="Agaro product page"><figcaption>Agaro: a spin-to-win popup covers the product on load</figcaption></figure></div>
   </div>
@@ -769,18 +799,18 @@ p.fix b{color:var(--green)}
 <section id="solutions">
 <div class="wrap">
   <div class="eyebrow">03 &nbsp;·&nbsp; <b>Solutions</b></div>
-  <h2>Four workstreams, <em>one connected growth team</em></h2>
-  <p class="lede">Each solution below directly addresses one of the problems above. Wonderchef can run the workstreams together or start with one.</p>
+  <h2>How Troopod <em>fixes each problem</em></h2>
+  <p class="lede">Each solution below fixes one or more of the problems above. Wonderchef can run them together or start with one.</p>
 
   <!-- S3 -->
   <div class="sol" id="sol-troocro">
-    <div class="sol-head"><div class="num">01</div><h3>TrooCRO, full-stack CRO offering</h3></div>
-    <div class="solves">Solves &rarr; <b>Problem 01, price, proof and demo missing from the Chef Magic page</b></div>
-    <p>TrooCRO is Troopod's dedicated conversion rate optimisation offering. It starts with a comprehensive, 500+ parameter audit of the entire website. The findings shape a long-term roadmap of experiments, which the team executes and measures regularly to improve conversion rate over time.</p>
+    <div class="sol-head"><div class="num">01</div><h3>TrooCRO, conversion testing</h3></div>
+    <div class="solves">Solves &rarr; <b>Problem 01, Chef Magic does not sell on phones</b></div>
+    <p>TrooCRO is Troopod's conversion offering. It starts with a 500+ point audit of the website. The findings become a plan of A/B tests, which the team runs and measures to raise the conversion rate over time.</p>
 
     <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:24px">
-      <div class="stat"><b class="sm">25%<u class="up">&#8599;</u></b><span>Average conversion upside across Troopod's CRO engagements as high-priority barriers are identified and addressed.</span></div>
-      <div class="stat"><b class="sm">75%<u class="up">&#8599;</u></b><span>Experiment success rate across Troopod's CRO work, measured through ongoing testing and performance reviews.</span></div>
+      <div class="stat"><b class="sm">25%<u class="up">&#8599;</u></b><span>Average conversion increase across Troopod's CRO clients.</span></div>
+      <div class="stat"><b class="sm">75%<u class="up">&#8599;</u></b><span>Share of Troopod's CRO tests that produced a win.</span></div>
     </div>
 
     <div class="btn-row">
@@ -793,9 +823,9 @@ p.fix b{color:var(--green)}
 
   <!-- S TROO3D -->
   <div class="sol" id="sol-troo3d">
-    <div class="sol-head"><div class="num">02</div><h3>Troo3D, interactive 3D on the Chef Magic PDP</h3></div>
-    <div class="solves">Solves &rarr; <b>Problem 02, a machine that cannot be judged from photos</b></div>
-    <p>A working sample built for Chef Magic, placed where the product images sit on the live page, with a 3D and Photos switch. The buyer turns the robot, taps the lid to lift off the steamer and lid, and in How it works watches it weigh, chop, saut&eacute;, knead, steam and clean inside a see-through jar. In the box takes it apart into all 14 parts, and Size shows the 46 cm by 42 cm footprint Wonderchef states. Every line on it comes from the live Chef Magic page.</p>
+    <div class="sol-head"><div class="num">02</div><h3>Troo3D, interactive 3D for Chef Magic</h3></div>
+    <div class="solves">Solves &rarr; <b>Problem 02, Chef Magic cannot be judged from photos</b></div>
+    <p>A working sample for Chef Magic, placed where the product photos sit on the live page, with a switch between 3D and Photos. The buyer can turn the machine and tap the lid to lift it off. How it works shows it weigh, chop, saut&eacute;, knead, steam and clean inside a see-through jar. In the box shows all 14 parts. Size shows the 46 cm by 42 cm footprint stated by Wonderchef. All text is taken from the live Chef Magic page.</p>
     <div class="embed" id="troo3d-embed">
       <iframe src="3d/index.html" title="Wonderchef Chef Magic Troo3D sample" loading="lazy" allow="fullscreen; xr-spatial-tracking" scrolling="no"></iframe>
     </div>
@@ -806,13 +836,13 @@ p.fix b{color:var(--green)}
 
   <!-- S2 -->
   <div class="sol" id="sol-trooperformance">
-    <div class="sol-head"><div class="num">03</div><h3>TrooPerformance, speed plus search and AI visibility</h3></div>
-    <div class="solves">Solves &rarr; <b>Problems 03 and 04, slow mobile pages and weak search and AI visibility</b></div>
-    <p>TrooPerformance is a Troopod offering for website speed and search visibility. One pass fixes both problems, because the scripts that slow the page and the data that feeds search both sit in the same theme.</p>
+    <div class="sol-head"><div class="num">03</div><h3>TrooPerformance, speed and search</h3></div>
+    <div class="solves">Solves &rarr; <b>Problems 03 and 04, slow pages and missing from AI answers</b></div>
+    <p>TrooPerformance is a Troopod offering for website speed and search visibility. Both problems are fixed in one piece of work, because the scripts that slow the site and the data that search engines read sit in the same theme.</p>
 
-    <div class="feats"><div class="feat"><div class="n">01</div><h4>Audit and fix in 48 hrs</h4><p>We find what slows wonderchef.com down and fix it on a duplicate theme, so nothing touches the live store until Wonderchef has reviewed it.</p></div><div class="feat"><div class="n">02</div><h4>Taps that respond</h4><p>Fix the script error in 27% of sessions, load chat and apps on demand, and take tap response under 200ms on the home page and bestsellers.</p></div><div class="feat"><div class="n">03</div><h4>A page that holds still</h4><p>Reserve space for the top bars and banners and drop the render-blocking speed app, so layout shift falls under 0.1.</p></div></div>
-    <div class="subh">FOR SEARCH AND AI, PROBLEM 04</div>
-    <div class="feats"><div class="feat"><div class="n">01</div><h4>Product data on every PDP</h4><p>Product, Offer, rating and breadcrumb markup on Chef Magic, Roti Magic 2.0 and the whole range, with the real rating count and the return rule the policy states.</p></div><div class="feat"><div class="n">02</div><h4>A clean index</h4><p>Test, employee, feed and copy pages pulled from the sitemap, old campaign collections redirected, and the wrong cooker copy rewritten.</p></div><div class="feat"><div class="n">03</div><h4>Pages AI can quote</h4><p>Best air fryer, mixer grinder and 3 litre cooker buying guides in plain text, a brand llms.txt, and FAQ answers that name sizes, wattage and warranty.</p></div></div>
+    <div class="feats"><div class="feat"><div class="n">01</div><h4>Audit and fix in 48 hours</h4><p>We find what slows wonderchef.com down and fix it on a copy of the theme. Nothing changes on the live store until Wonderchef approves it.</p></div><div class="feat"><div class="n">02</div><h4>Faster response to taps</h4><p>Fix the script error seen in 27% of sessions, load chat and apps only when needed, and bring tap response under 200ms on the home page and bestsellers.</p></div><div class="feat"><div class="n">03</div><h4>No jumping while the page loads</h4><p>Reserve space for the top bars and banners and remove the speed app script that delays the page, so layout shift falls below 0.1.</p></div></div>
+    <div class="subh">SEARCH AND AI, PROBLEM 04</div>
+    <div class="feats"><div class="feat"><div class="n">01</div><h4>Product data on every product page</h4><p>Price, stock, rating and category data on Chef Magic, Roti Magic 2.0 and the full range, with the real rating count and the real return rule.</p></div><div class="feat"><div class="n">02</div><h4>Remove unwanted pages</h4><p>Test, employee, feed and copy pages removed from the sitemap, old campaign pages redirected, and the wrong cooker text corrected.</p></div><div class="feat"><div class="n">03</div><h4>Pages AI tools can quote</h4><p>Buying guides for air fryers, mixer grinders and 3 litre cookers, a Wonderchef llms.txt file, and FAQ answers that state sizes, wattage and warranty.</p></div></div>
 
     <div class="stats">
       <div class="stat"><b class="sm">+93%<u class="up">&#8599;</u></b><span>Performance score, mobile (31.4 to 60.6)</span></div>
@@ -828,18 +858,18 @@ p.fix b{color:var(--green)}
 
   <!-- S1 -->
   <div class="sol" id="sol-troolaunch">
-    <div class="sol-head"><div class="num">04</div><h3>TrooLaunch, ad-matched landing pages</h3></div>
-    <div class="solves">Solves &rarr; <b>Problem 05, ads that land on a different offer</b></div>
-    <p>Instead of every creative opening a collection or the home page, Troopod builds a page for the exact offer in the ad, and a landing page for each season, starting with gifting.</p>
+    <div class="sol-head"><div class="num">04</div><h3>TrooLaunch, landing pages that match each ad</h3></div>
+    <div class="solves">Solves &rarr; <b>Problem 05, ads and pages show different offers</b></div>
+    <p>Instead of sending every ad to a collection or the home page, Troopod builds a page for the exact offer in each ad, and a page for each season, starting with gifting.</p>
 
-    <div class="feats"><div class="feat"><div class="n">01</div><h4>Offer-matched sale pages</h4><p>The ad&#x27;s offer in the headline and the bestselling air fryers with prices in the first phone screen, so a 10% or 15% promise is what the buyer sees.</p></div><div class="feat"><div class="n">02</div><h4>A Chef Magic film page</h4><p>The film continues into a short demo, then Book a free home demo, the 2-year doorstep warranty and the price, before the cart.</p></div><div class="feat"><div class="n">03</div><h4>One Pay Day page</h4><p>The three real tiers, 5%, 10% and 15% above ₹2,499, ₹3,999 and ₹7,499, with products grouped by the tier they reach.</p></div></div>
+    <div class="feats"><div class="feat"><div class="n">01</div><h4>Sale pages that match the ad</h4><p>The offer from the ad in the headline, and the bestselling air fryers with prices in the first phone screen, so the buyer sees the 10% or 15% they were promised.</p></div><div class="feat"><div class="n">02</div><h4>A Chef Magic video page</h4><p>A page that follows on from the video ad: a short demo, a Book a free home demo button, the 2-year doorstep warranty and the price, before the cart.</p></div><div class="feat"><div class="n">03</div><h4>One Pay Day page</h4><p>The three real discount levels, 5%, 10% and 15% above ₹2,499, ₹3,999 and ₹7,499, with products grouped by level.</p></div></div>
 
     <div class="season">
-      <div class="season-h">Season pages through the year</div>
+      <div class="season-h">Season pages for the year</div>
       <div class="season-grid">
         <div class="sz"><div class="when">Now to February</div><h4>Winter and wedding gifting</h4><p>Chef Magic at ₹32,999 with the home demo, and Roti Magic 2.0 at ₹79,999, for the gifting season.</p></div>
-        <div class="sz"><div class="when">January</div><h4>New Year, less oil</h4><p>The Evita 6.5L air fryer at ₹5,699 and the air fryer range, matched to resolution-season ads.</p></div>
-        <div class="sz"><div class="when">March to June</div><h4>Summer drinks</h4><p>Nutri-blend for smoothies and shakes, replacing the summer sale creative still running today.</p></div>
+        <div class="sz"><div class="when">January</div><h4>New Year, healthier cooking</h4><p>The Evita 6.5L air fryer at ₹5,699 and the air fryer range, matched to resolution-season ads.</p></div>
+        <div class="sz"><div class="when">March to June</div><h4>Summer drinks</h4><p>Nutri-blend for smoothies and shakes, replacing the summer sale ad still running today.</p></div>
         <div class="sz"><div class="when">Every month</div><h4>Pay Day deals</h4><p>The real tiers in one place: 5% off above ₹2,499, 10% above ₹3,999, 15% above ₹7,499, with products sorted by tier.</p></div>
       </div>
     </div>
@@ -881,13 +911,13 @@ p.fix b{color:var(--green)}
 <section id="start">
 <div class="wrap">
   <div class="eyebrow">04 &nbsp;·&nbsp; <b>Where to Start</b></div>
-  <h2>Start with the pages buyers already reach, <em>then fix what sits underneath them</em></h2>
-  <p class="lede">Troopod recommends this order based on what is costing Wonderchef orders today and what pays back fastest.</p>
+  <h2>Start with Chef Magic, <em>then speed and search</em></h2>
+  <p class="lede">We recommend this order based on what is costing Wonderchef the most orders today and what pays back fastest.</p>
 
   <div class="barrier">
-      <div class="tag">URGENT &nbsp;&middot;&nbsp; GIFTING SEASON LIVE NOW</div>
-      <h4>Every Chef Magic film click opens a page with no price, no proof and no demo in view</h4>
-      <p>About 68,000 video campaign sessions a month land on Chef Magic, a page where phones add to cart at 3.1%. The TrooCRO audit estimates the Chef Magic package alone at ₹4.6 to 9.8 lakh a month.</p>
+      <div class="tag">URGENT &nbsp;&middot;&nbsp; GIFTING SEASON IS LIVE</div>
+      <h4>Chef Magic video ads open a page with no price, rating or demo button in view</h4>
+      <p>About 68,000 visits a month from video campaigns land on Chef Magic, where phones add to cart at 3.1%. The TrooCRO audit estimates the Chef Magic fixes alone at ₹4.6 to 9.8 lakh a month.</p>
     </div>
 
   <div class="prio-list">
@@ -895,44 +925,44 @@ p.fix b{color:var(--green)}
       <div class="pn">01</div>
       <div class="prio-body">
         <div class="prio-top">
-          <h4>TrooCRO, full-stack CRO offering</h4>
+          <h4>TrooCRO, conversion testing</h4>
           <a class="pill" href="#sol-troocro">START HERE &rarr;</a>
-          <span class="prio-time">Seven changes already scoped and costed</span>
+          <span class="prio-time">Seven changes already planned and costed</span>
         </div>
-        <p>Starts with mobile checkout and the Chef Magic package, then Roti Magic 2.0 and the buy box on the bestsellers, each one A/B tested.</p>
+        <p>Starts with mobile checkout and the Chef Magic fixes, then Roti Magic 2.0 and the buy section on the bestsellers. Each change is A/B tested.</p>
       </div>
     </div>
     <div class="prio">
       <div class="pn">02</div>
       <div class="prio-body">
         <div class="prio-top">
-          <h4>TrooPerformance, speed plus search and AI visibility</h4>
+          <h4>TrooPerformance, speed and search</h4>
           
-          <span class="prio-time">Live in under 48 hrs</span>
+          <span class="prio-time">Live in under 48 hours</span>
         </div>
-        <p>Tap response, layout shift, product data on Chef Magic and Roti Magic, a clean sitemap and pages AI can quote. Done on a duplicate theme.</p>
+        <p>Tap response, layout shift, product data on Chef Magic and Roti Magic, a clean sitemap and pages AI tools can quote. Done on a copy of the theme.</p>
       </div>
     </div>
     <div class="prio">
       <div class="pn">03</div>
       <div class="prio-body">
         <div class="prio-top">
-          <h4>TrooLaunch, ad-matched landing pages</h4>
+          <h4>TrooLaunch, landing pages that match each ad</h4>
           
-          <span class="prio-time">Live in under 48 hrs once briefed</span>
+          <span class="prio-time">Live in under 48 hours once briefed</span>
         </div>
-        <p>Offer-matched sale pages and a Chef Magic film page, then season pages through the year.</p>
+        <p>Sale pages that match each ad and a Chef Magic video page, then season pages through the year.</p>
       </div>
     </div>
     <div class="prio">
       <div class="pn">04</div>
       <div class="prio-body">
         <div class="prio-top">
-          <h4>Troo3D, interactive 3D on the Chef Magic PDP</h4>
+          <h4>Troo3D, interactive 3D for Chef Magic</h4>
           
-          <span class="prio-time">Deployed on the Chef Magic PDP</span>
+          <span class="prio-time">Added to the Chef Magic product page</span>
         </div>
-        <p>Lets the buyer turn the robot, open it into its parts and check the size before paying ₹32,999.</p>
+        <p>Lets buyers turn the machine, see its parts and check its size before paying ₹32,999.</p>
       </div>
     </div>
   </div>
@@ -943,12 +973,12 @@ p.fix b{color:var(--green)}
 <section id="why">
 <div class="wrap">
   <div class="eyebrow">05 &nbsp;·&nbsp; <b>Why Troopod</b></div>
-  <h2>100+ brands, <em>real results</em></h2>
+  <h2>Results from <em>100+ brands</em></h2>
   <p class="lede">Troopod is run by operators who have built and scaled billion-dollar consumer businesses from scratch</p>
 
   <div class="stats four">
     <div class="stat"><b class="sm">100+</b><span>Brands powered</span></div>
-    <div class="stat"><b class="sm">Full-stack</b><span>Strategy, design, dev, CRO</span></div>
+    <div class="stat"><b class="sm">Full service</b><span>Strategy, design, dev, CRO</span></div>
     <div class="stat"><b class="sm">10x<u class="up">&#8599;</u></b><span>Faster with TrooAI agents</span></div>
     <div class="stat"><b class="sm">48 hrs</b><span>For speed fixes</span></div>
   </div>
