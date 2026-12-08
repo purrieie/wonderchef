@@ -976,6 +976,6 @@ details .lrow .tag,details .lrow .ln{color:var(--muted-2)}
   <p>Prepared for the Wonderchef e-commerce team</p>
 </footer>
 
-<script>['pdp-embed','ven-embed'].forEach(id=>{const f=document.getElementById(id);if(!f)return;const fit=()=>{try{const d=f.contentDocument;if(d&&d.body)f.style.height=Math.ceil(d.documentElement.scrollHeight)+2+'px'}catch(e){}};f.addEventListener('load',()=>{fit();setTimeout(fit,700);setTimeout(fit,2000)});addEventListener('resize',()=>setTimeout(fit,150))})</script>
+<script>['pdp-embed','ven-embed'].forEach(id=>{const f=document.getElementById(id);if(!f)return;const fit=()=>{try{const d=f.contentDocument;if(d&&d.body)f.style.height=Math.ceil(Math.max(d.body.scrollHeight,d.body.offsetHeight))+4+'px'}catch(e){}};f.addEventListener('load',()=>{fit();setTimeout(fit,700);setTimeout(fit,2000);try{const d=f.contentDocument;new ResizeObserver(fit).observe(d.body);d.addEventListener('click',()=>{setTimeout(fit,50);setTimeout(fit,400)})}catch(e){}});addEventListener('resize',()=>setTimeout(fit,150))})</script>
 </body>
 </html>
